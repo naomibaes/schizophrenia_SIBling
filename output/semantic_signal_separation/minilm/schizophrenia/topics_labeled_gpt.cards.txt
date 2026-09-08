@@ -1,0 +1,508 @@
+================================================================================================
+TOPIC 0
+------------------------------------------------------------------------------------------------
+Axis: Perceptions of Safety and Community
+High pole: Positive Community Engagement
+Low pole: Concerns Over Violence
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+community, engagement, support, togetherness, celebration, history
+
+Low keywords:
+shootings, violence, fear, mental health, gun control, terror
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+toll, melanie, marie, clayton, lane, manning, texas, derek, lynn, maria, cambridge,
+mash, houston, manchester, oakland, hub, ferguson, maine …(+7)
+
+Negative terms (preview):
+shootings, shooting, ross, knitting, placebo, shaw, placebos, needles, placebo-
+controlled, neuropsychiatry, shooter's, prudent, terroristic, prolactin, firearm,
+pragmatic, booze, shoots …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive excerpts highlight community events and personal connections, emphasizing a
+sense of safety and engagement. In contrast, the negative excerpts focus on violence,
+mental health issues, and gun-related incidents, reflecting societal fears and concerns.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 1
+------------------------------------------------------------------------------------------------
+Axis: Political Engagement vs. Immigration Issues
+High pole: Political Participation
+Low pole: Immigration Challenges
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+polls, elections, voters, campaigning, candidates, electorate
+
+Low keywords:
+immigration, deportation, refugee, undocumented, visa, relocation
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+polls, polled, polling, elections, election, campaigning, poll, ballots, mcdonnell,
+clinton, sanders, ballot, voters, lindsey, electorate, campaigns, surveyed, pounded
+…(+7)
+
+Negative terms (preview):
+emigrated, deportation, undocumented, extradition, immigrant, tampabay, fti, migrants,
+patent, outlet, acp, abroad, fixture, reactive, reimbursement, relocation, immigration,
+evp …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole is characterized by terms related to political processes and voter
+engagement, as seen in excerpts discussing elections and public opinion. In contrast,
+the negative pole focuses on immigration-related challenges, highlighting issues faced
+by migrants and refugees, which are less about political participation and more about
+legal and social struggles.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 2
+------------------------------------------------------------------------------------------------
+Axis: Mental Health and Treatment Perspectives
+High pole: Positive Mental Health Outcomes
+Low pole: Negative Mental Health Experiences
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+clinical-stage, psychometric, pharmacokinetics, cognitive benefit, treatment,
+neuropsychiatric, memory, youthful
+
+Low keywords:
+panic disorder, mental illness, delusions, suffering, incompetent, disgruntled,
+sickened, entitled
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+nelson, motel, forearm, serving, motels, bp, pharmacokinetic, pharmacokinetics,
+minneapolis, sergeant, clinical-stage, serve, lp, psychometric, youthful, moderate-to-
+severe, pounding, waitress …(+7)
+
+Negative terms (preview):
+highland, andrews, nicholas, witches, malcolm, anthony, ions, phillip, theresa, heinous,
+disgruntled, simon, joan, sickle, charity, nichols, ion, charities …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes advancements in mental health treatment and cognitive
+benefits, as seen in excerpts discussing clinical studies and positive outcomes. In
+contrast, the negative pole highlights struggles with mental illness, including panic
+disorders and delusions, reflecting a more pessimistic view of mental health
+experiences.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 3
+------------------------------------------------------------------------------------------------
+Axis: Celebration vs. Mundanity
+High pole: Celebratory and Honoring
+Low pole: Routine and Preparation
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+awards, honoring, celebrated, prominence, eccentric, holidays, laureate
+
+Low keywords:
+preparation, necessities, responsibilities, guidance, furnished, consultation, mortgage
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+pumpkin, dots, gardner, devils, sid, aphasia, caroline, dot, apa, awards, hurricanes,
+awardees, sidonia, honoring, saint, prominence, celebrated, carmel …(+7)
+
+Negative terms (preview):
+dishes, refined, tuna, necessities, butcher, intending, preparation, furnished, bathtub,
+bone, guidance, instruction, pre-specified, chop, sink, chopped, preparing, mortgage
+…(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes themes of celebration, recognition, and honor, as seen in
+the excerpts discussing awards and mental health advocacy. In contrast, the negative
+pole focuses on mundane tasks and responsibilities, highlighting a lack of excitement or
+recognition in daily life.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 4
+------------------------------------------------------------------------------------------------
+Axis: Cultural Engagement vs. Isolation
+High pole: Cinematic Appreciation
+Low pole: Mental Health Struggles
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+cinema, films, kindness, satisfaction, storytelling, emotional connection
+
+Low keywords:
+mental illness, isolation, suicide, stalking, criminal behavior, psychosis
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+indifferent, films, cinema, movies, nc, scott, princess, indifference, asheville,
+mchenry, movie, diana, campbell, actor, menace, kindness, kimberly, jewel …(+7)
+
+Negative terms (preview):
+genotyping, ywca, novo, nyse, forming, yeast, ortiz, newyork, timber, perez, founders,
+ritual, establishment, forth, contemplate, emerged, seminar, grassroots …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes a deep appreciation for cinema and storytelling,
+highlighting emotional connections and satisfaction derived from films. In contrast, the
+negative pole focuses on mental health struggles, isolation, and criminal behavior,
+indicating a lack of engagement with cultural or social narratives.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 5
+------------------------------------------------------------------------------------------------
+Axis: Health and Wellness Perspectives
+High pole: Positive Health Engagement
+Low pole: Negative Health Concerns
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+exercising, fitness, tracking, workout, obesity, aerobics, accelerated
+
+Low keywords:
+neuropathy, difficult-to-treat, warned, caution, schizophrenia, neurodegeneration, harm
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+exercising, abdominal, accelerated, tracking, belly, fitness, signal, trajectories,
+bicycles, radios, signals, stomach, obesity, exercise, structures, aerobics, aerobic,
+cycling …(+7)
+
+Negative terms (preview):
+hyde, advises, aid, neuropathic, nathan, warned, cautioned, bet, neuropathy, baths, non-
+clinical, dig, difficult-to-treat, neurologists, ross, neurodegeneration, pot, harmed
+…(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes active engagement in health and fitness activities, as seen
+in terms like 'exercising' and 'fitness.' In contrast, the negative pole focuses on
+health concerns and warnings related to serious conditions, such as 'neuropathy' and
+'schizophrenia,' indicating a lack of positive health engagement.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 6
+------------------------------------------------------------------------------------------------
+Axis: Legislative Actions and Criminal Justice
+High pole: Support for Legislative Reforms
+Low pole: Critique of Incarceration Practices
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+bipartisan, legislative, mental health, coverage, principles, policymakers, fairness,
+repeal
+
+Low keywords:
+incarceration, jailing, prisons, inmates, deportation, criminal justice, mental illness,
+discrimination
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+repeal, bst, legislative, crawford, senate, commits, bipolar, union, criticisms, veto,
+diagram, principles, complements, linkage, karl, objections, beta, policymakers …(+7)
+
+Negative terms (preview):
+unfit, cages, jailed, incarcerated, jailing, jail, inmates, mckee, prisons, arena, fled,
+mike, paralyzed, incarcerate, volunteering, hospitalized, prison, fleeing …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole excerpts focus on legislative efforts to improve mental health
+coverage and bipartisan support for reforms, emphasizing principles of fairness and
+equality. In contrast, the negative pole excerpts highlight issues related to
+incarceration, discrimination, and the challenges faced by individuals within the
+criminal justice system, indicating a critique of current practices.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 7
+------------------------------------------------------------------------------------------------
+Axis: Heat and Well-being
+High pole: Positive Heat Effects
+Low pole: Negative Heat Associations
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+wellness, energy, heating, warmth, sunlight, alleviate, hyperglycemia
+
+Low keywords:
+mental illness, schizophrenia, anxiety, depression, frustrations, coping skills
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+hypothermia, energy, dreary, wang, wellness, alleviate, heating, fairfax, shining,
+sunny, energetic, coffee, baking, energies, minneapolis, nap, warmth, sunlight …(+7)
+
+Negative terms (preview):
+lancaster, concomitant, potato, potatoes, varney, commissioners, commission, catherine,
+cannabidiol, delegates, commission's, naval, co-director, vna, nuns, windsor, mcclellan,
+charlotte …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes the beneficial aspects of heat and wellness, with terms
+like 'energy' and 'alleviate' suggesting a focus on health and vitality. In contrast,
+the negative pole highlights the struggles associated with mental illness and societal
+issues, with terms like 'schizophrenia' and 'frustrations' indicating a lack of positive
+outcomes.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 8
+------------------------------------------------------------------------------------------------
+Axis: Music and Emotional Expression
+High pole: Positive Musical Engagement
+Low pole: Negative Personal Experiences
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+conductor, emotion, music, creativity, performance, imagination, beauty
+
+Low keywords:
+families, lifestyles, mental illness, obesity, genetics, problems, anxiety
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+flea, powder, hepatitis, morse, percussion, col, conductor, directive, dewitt, oxide,
+litter, precipitated, anticoagulant, congestion, lead, pd, analytical, serum …(+7)
+
+Negative terms (preview):
+divestitures, families, mcgovern, believable, jessica, lifestyles, casinos, defy, gala,
+jason, supernatural, geneticists, lifesaving, growers, jeff, eyewitnesses, resorts,
+dream …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole excerpts emphasize the emotional and creative aspects of music,
+highlighting performances and the beauty of musical expression. In contrast, the
+negative pole excerpts focus on personal struggles, family issues, and mental health,
+indicating a lack of positive engagement with music or emotional expression.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 9
+------------------------------------------------------------------------------------------------
+Axis: Mental Health and Treatment Perspectives
+High pole: Supportive Mental Health Narratives
+Low pole: Negative Mental Health Experiences
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+schizophrenia, treatment, support, community health, mental competence, care
+
+Low keywords:
+bipolar disorder, depression, mental breakdown, incompetency, drug abuse, violence
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+farmington, ms, paycheck, azn, ml, murphy, pc, msn, murphy's, tyler, nixon, monk,
+machines, nathan, oliver, alexza, hayes, mcgovern …(+7)
+
+Negative terms (preview):
+becker, jar, bears, abbvie, tennis, irving, leather, von, courtney, leonard, jill,
+bonds, plasma, baseball, jennifer, barnes, kathryn, marc …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole excerpts emphasize supportive narratives around mental health
+treatment and community care, highlighting the importance of understanding and
+addressing mental health issues. In contrast, the negative pole excerpts focus on
+personal struggles with mental illness, including violence and breakdowns, indicating a
+more distressing perspective on mental health.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 10
+------------------------------------------------------------------------------------------------
+Axis: Media and Public Perception
+High pole: Positive Media Engagement
+Low pole: Negative Public Sentiment
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+celebrity, publications, magazines, news-releases, entertainment, media, events
+
+Low keywords:
+trucks, battlefield, mind-altering, camps, vehicles, intimidation, isolation
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+stern, magazines, cheryl, magazine, simmons, loughner, tabloid, celebrity, harvey,
+magazine's, signed, news-releases, wesley, katie, tacked, chest, enrollment, wednesdays
+…(+7)
+
+Negative terms (preview):
+trucks, ai, mind-altering, playground, valley, campsite, facilitator, camps, truck,
+mastermind, camp, trail, battlefield, gm, factories, cgi-bin, ada, fticonsulting …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole is characterized by terms related to media, celebrity culture, and
+public engagement, as seen in excerpts discussing entertainment events and media
+interactions. The negative pole features terms associated with conflict, isolation, and
+negative public sentiment, reflecting a more critical view of societal issues.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 11
+------------------------------------------------------------------------------------------------
+Axis: Civic Engagement and Alienation
+High pole: Active Participation and Sacrifice
+Low pole: Disconnection and Passivity
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+vested, passions, federal, sacrifices, reintegration, indigenous, beneficiaries
+
+Low keywords:
+desk, mute, school-age, portable, teen-age, typing
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+vested, passions, federal, contrasts, frontiers, flags, beneficiary, sacrifices,
+recruit, traders, western, ineligible, reintegration, motives, regimens, factions,
+beneficiaries, regimen …(+7)
+
+Negative terms (preview):
+desk, popping, clout, desks, speech, throat, lap, spree, sofa, speaker, swallowing,
+school-age, bedridden, mute, laptop, keyboard, coma, dent …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes active civic engagement, sacrifices for community, and the
+reintegration of marginalized groups, as seen in excerpts discussing frontier
+settlements and immigrant experiences. In contrast, the negative pole reflects
+disconnection and passivity, with terms related to mundane, isolated activities and a
+lack of engagement.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 12
+------------------------------------------------------------------------------------------------
+Axis: Mental Health and Treatment Perspectives
+High pole: Positive Mental Health Outcomes
+Low pole: Negative Mental Health Issues
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+infertility, electroconvulsive, schizophrenia, mental illness, stimulation, care,
+treatment, research
+
+Low keywords:
+schizophrenia, delusional disorder, mental health, insanity, disorder, violence,
+cognitive impairment, crisis
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+qtc, smithkline, morris, electroconvulsive, incentives, fibrillation, smith, circuits,
+stimulation, transmitted, tc, giving, disconcerting, lloyd, telecommunications, blanket,
+jennings, incentive …(+7)
+
+Negative terms (preview):
+illinois, chicago, amy, examiner, il, examiner's, eagle, examiners, ave, paris,
+enterprise, springfield, stellar, iloperidone, museum, imaging, catalog, scholar …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole excerpts focus on advancements in mental health research and
+treatment, highlighting positive outcomes and the importance of care. In contrast, the
+negative pole excerpts emphasize mental health crises, disorders, and the implications
+of untreated conditions, indicating a more pessimistic view of mental health issues.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 13
+------------------------------------------------------------------------------------------------
+Axis: Mental Health and Artistic Expression
+High pole: Mental Health Challenges and Crime
+Low pole: Literary and Musical Creativity
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+tactics, behavioral, terror, seclusion, aggression, mental illness, scammers, videotapes
+
+Low keywords:
+novelist, composer, biographies, literature, manuscript, songwriting, poets, nonfiction
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+circus, torture, behavioral, miami, predatory, dean, terrorizing, tactics, terror,
+descendants, fraternity, videotapes, ucla's, floors, guards, terrorized, varsity,
+screens …(+7)
+
+Negative terms (preview):
+novelist, bangor, songwriting, singer-songwriter, songwriter, joyce, composer, npr,
+musician, npr's, brewing, ampakine, composers, pianist, novels, compose, author's,
+manuscript …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole focuses on the challenges and criminal aspects of mental health, with
+terms like 'tactics' and 'aggression' reflecting serious issues. In contrast, the
+negative pole emphasizes artistic pursuits and literary creativity, as seen in the focus
+on novelists and composers, indicating a more abstract and cultural engagement.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 14
+------------------------------------------------------------------------------------------------
+Axis: Legal and Social Challenges
+High pole: Legal Indictments and Social Support
+Low pole: Social Conflicts and Animal Welfare
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+indicted, applicant, eligible, depraved, destitute, mental health, support, prosecution
+
+Low keywords:
+alliances, rivalry, peaceful, norms, geographical, wildlife, pets, mutual
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+prospect, hernandez, indicted, naranon, tenncare, gonzalez, yates, indictment, ryan,
+dish, prospectus, depraved, reid, daniel, interviewer, indictments, destitute, applicant
+…(+7)
+
+Negative terms (preview):
+alliances, peacefully, rivalry, south, allies, wildlife, peaceful, leash, animals,
+waltham, unnatural, binds, mutual, springfield, norms, rivals, oregon, geographical
+…(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole focuses on legal issues such as indictments and social support
+systems, as seen in excerpts discussing indictments and mental health services. In
+contrast, the negative pole emphasizes social conflicts and animal welfare, with terms
+related to alliances and wildlife, indicating a focus on societal relationships rather
+than legal matters.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+

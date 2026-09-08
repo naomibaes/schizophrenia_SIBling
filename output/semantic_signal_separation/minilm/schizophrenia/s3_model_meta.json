@@ -1,0 +1,15 @@
+{
+  "embeddings_npy": "output/embeddings/articles/schizophrenia/minilm/doc_embeddings.npy",
+  "metadata_csv": "output/embeddings/articles/schizophrenia/minilm/metadata.csv",
+  "out_dir": "s3_dynamic/schizophrenia/minilm_k15/dynamic",
+  "year_min": 1985,
+  "year_max": 2025,
+  "bins": 8,
+  "n_pca": 384,
+  "n_components": 15,
+  "random_state": 42,
+  "max_iter": 800,
+  "ridge_alpha": 1.0,
+  "n_docs": 73134,
+  "embedding_dim": 384
+}

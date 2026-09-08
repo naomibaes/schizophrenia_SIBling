@@ -1,0 +1,500 @@
+================================================================================================
+TOPIC 0
+------------------------------------------------------------------------------------------------
+Axis: Political Engagement and Disengagement
+High pole: Political Participation
+Low pole: Disconnection from Politics
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+polling, elections, voter, ballot, reelection, primaries, electoral, GOP
+
+Low keywords:
+scholarship, career, grades, disciplinary, harsh, baffling, retaliation, jarring
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+polling, polls, polled, elections, election, reid, vice, gore, electoral, voter,
+recount, reelection, sanders, clinton, terry, ballot, primaries, hyde …(+7)
+
+Negative terms (preview):
+scholarship, hallways, scholarships, retaliation, loughner, lofty, harsh, cellar,
+ducked, career-high, wailing, cruel, career, larceny, baffling, abide, runway, castle
+…(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole is characterized by terms related to political processes and voter
+engagement, as seen in excerpts discussing elections and voter sentiment. In contrast,
+the negative pole features terms that suggest disconnection and issues unrelated to
+political participation, indicating a lack of engagement with political matters.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 1
+------------------------------------------------------------------------------------------------
+Axis: Physicality and Action vs. Regulation and Control
+High pole: Dynamic and Engaging Experiences
+Low pole: Stagnation and Regulation
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+slapping, magnetic, impulse, striking, hovering, rowdy, nuisance, fervor
+
+Low keywords:
+regulated, drowned, whispered, ramifications, disappearance, trace, storyline, boasted
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+slapping, magnetic, brick, tart, sparks, hovering, scratching, fe, rowdy, pat, nuisance,
+stamps, eviction, roof, impulse, striking, strike, dennis …(+7)
+
+Negative terms (preview):
+trailed, regulated, bryan, outlaw, drowned, prophet, hearings, wistful, creek,
+auditorium, rerun, ramifications, whispered, bow, storyline, richly, spectacle, boasted
+…(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes dynamic actions and engaging experiences, as seen in
+excerpts discussing stunt performances and vibrant community events. In contrast, the
+negative pole reflects themes of regulation, stagnation, and loss, highlighting a sense
+of control and absence of vitality.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 2
+------------------------------------------------------------------------------------------------
+Axis: Temporal Commitment and Challenges
+High pole: Engagement and Duration
+Low pole: Disconnection and Stagnation
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+campaigns, weekly, three-week, recurring, tactic, concerns, grueling
+
+Low keywords:
+wealth, affluent, dusty, wooden, belongings, prayed, choked
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+mccourt, mckellen, weeks, weekly, weeklong, grueling, three-week, retreated,
+considering, campaigns, six-week, declining, concerns, campaign, three-month, recurring,
+tactic, dipping …(+7)
+
+Negative terms (preview):
+neatly, oak, boston, aaron, prayed, choked, inning, tissue, inventor, willie, purse,
+wooden, indiana, richest, cord, affluent, mary's, dusty …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes ongoing engagement and commitment, as seen in terms like
+'campaigns' and 'weekly', suggesting active participation over time. In contrast, the
+negative pole reflects a sense of disconnection and stagnation, with terms like 'wealth'
+and 'dusty' indicating a lack of dynamic involvement or progress.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 3
+------------------------------------------------------------------------------------------------
+Axis: Justice and Moral Responsibility
+High pole: Supportive Justice
+Low pole: Negative Consequences
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+supervise, convicting, instructors, choreography, productions, weaving, culminating
+
+Low keywords:
+mediocrity, junkie, vanity, obscurity, disruptive, bipolar, schizophrenic
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+oversee, jeff, supervise, weaves, choreography, weaving, yarn, instructors, convicting,
+deborah, coordinator, instructor, wilson, convict, culminating, supervising, judy, cargo
+…(+7)
+
+Negative terms (preview):
+nick, vanity, junkie, mediocrity, age, adolescents, meds, nephew, sly, uncles, innate,
+syndrome, benign, bronze, youth, lucid, anna, aug …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes themes of supportive justice and moral responsibility, as
+seen in excerpts discussing the roles of instructors and the process of convicting. In
+contrast, the negative pole reflects themes of personal failure and societal issues,
+highlighted by terms like 'mediocrity' and 'junkie', indicating a lack of positive
+outcomes.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 4
+------------------------------------------------------------------------------------------------
+Axis: Literary Engagement vs. Abstract Imagination
+High pole: Literary Appreciation
+Low pole: Abstract Speculation
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+novels, books, bestseller, storytelling, texts, bookstore, crown, prince
+
+Low keywords:
+eccentric, imagine, lunatic, insight, flashbacks, envision, stumbling, evacuation
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+novels, czar, textbook, books, novel's, crown, prince, bookstore, book's, nicholas,
+book, sword, paperback, certificate, warring, culled, novel, bookstores …(+7)
+
+Negative terms (preview):
+eccentric, imagine, lunatic, envision, retrospect, incarnation, hollywood, avant-garde,
+imagines, insight, flashbacks, frontal, dazed, paparazzi, ins, flashback, stride,
+transient …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole is characterized by terms related to literature and storytelling, as
+seen in excerpts discussing popular books and authors. In contrast, the negative pole
+features terms associated with abstract and speculative thinking, often reflecting
+confusion or disorientation, as illustrated in the excerpts that focus on psychological
+states and imaginative scenarios.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 5
+------------------------------------------------------------------------------------------------
+Axis: Culinary Experience vs. Absurdity
+High pole: Positive Culinary Engagement
+Low pole: Negative Absurdity and Humor
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+foods, nutrition, cuisine, meals, cooking, wellness, beverages
+
+Low keywords:
+quirky, humor, goofy, comical, storm, wry, spooky
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+foods, beverages, fast-food, consume, culinary, nutrition, coffee, dairy, cuisine,
+catering, eatery, cafe, milk, drinks, cook, cooks, eating, barbecue …(+7)
+
+Negative terms (preview):
+wry, goofy, comically, comical, hovering, hovered, limb, swamp, rug, storm, humor,
+veterans, tattered, stitches, quirky, witty, limbs, arm …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole is characterized by terms related to food, nutrition, and culinary
+experiences, as seen in excerpts discussing health benefits and gourmet cooking. In
+contrast, the negative pole features terms associated with absurdity and humor,
+reflecting a focus on quirky and comical situations rather than substantive culinary
+discussions.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 6
+------------------------------------------------------------------------------------------------
+Axis: Social Responsibility and Governance
+High pole: Positive Engagement and Regulation
+Low pole: Negative Diplomatic Intrigue
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+regulate, pollution, elderly, energy, safety, community, feedback
+
+Low keywords:
+diplomatic, intrigue, abroad, robberies, marketplace, bond, corners
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+patricia, gallon, nun, gallons, proposition, pollution, chairman, joan, delegates,
+chairwoman, source, elderly, mary, drives, wife, lyric, sacramento, techno …(+7)
+
+Negative terms (preview):
+embassy, treasury, abroad, claw, newspaper, diplomatic, corners, corner, bond, edged,
+newspaper's, hugging, robberies, allies, cross-country, hearts, overseas, ambassador
+…(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes themes of social responsibility, regulation, and community
+engagement, as seen in discussions about energy management and accessibility for the
+elderly. In contrast, the negative pole focuses on diplomatic issues and intrigue,
+highlighting a lack of constructive engagement and the presence of conflict or crime.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 7
+------------------------------------------------------------------------------------------------
+Axis: Perception of Personal Struggles
+High pole: Resilience and Character
+Low pole: Despair and Disappointment
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+keen, embodies, character, martial, milieu, fees, marginally
+
+Low keywords:
+pragmatic, burdened, disappointment, paralysis, gridlock, despair, failure
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+keen, bradley, willie, brad, oliver, va, fee, charles, fees, milieu, bruce, moussaoui,
+character's, martial, marginally, kin, nancy, embodies …(+7)
+
+Negative terms (preview):
+stage, diaries, bursting, crystal, attic, journal, hart, dna, champagne, foil,
+fireworks, cellular, reunion, sparkling, pulse, funeral, testifies, memoirs …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes resilience and character through personal struggles, as
+seen in excerpts discussing mental health and personal growth. In contrast, the negative
+pole reflects feelings of despair and disappointment, highlighting failures and burdens
+in various contexts, such as personal and professional setbacks.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 8
+------------------------------------------------------------------------------------------------
+Axis: Health and Commitment
+High pole: Health and Medical Issues
+Low pole: Commitment and Real Estate
+Confidence: 0.9    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+pathology, diagnosis, illnesses, medical, prognosis, patients, complications, narcotics
+
+Low keywords:
+commitment, contracts, engagement, tenants, vows, marriages, real-estate, leases
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+pathology, diseases, diagnosis, disease, unfit, wheelchair, prognosis, medical, doctor,
+physician, illnesses, narcotics, illness, swelling, pediatric, complications, tumor,
+athlete …(+7)
+
+Negative terms (preview):
+commit, commits, condo, condominium, vows, tenants, commitment, committing, marriages,
+lease, co-owner, engaged, pledged, deed, commitments, committed, tenant, engagement
+…(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole focuses on health-related terms and issues, as seen in excerpts
+discussing medical conditions and patient experiences. In contrast, the negative pole is
+dominated by terms related to commitments and real estate, indicating a lack of health-
+related context. This clear distinction supports the labeling of the axis.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 9
+------------------------------------------------------------------------------------------------
+Axis: Taxation and Economic Perception
+High pole: Positive Economic Impact
+Low pole: Negative Economic Outlook
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+tax, rating, review, merits, score, assessed, conscience
+
+Low keywords:
+storm, apocalypse, uncooperative, catastrophic, villains, opponents
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+tax, rating, rate, taxes, lee, review-journal, first-rate, self-serving, taxing,
+positively, conscience, merits, pace, assessed, judging, fee, kay, sen …(+7)
+
+Negative terms (preview):
+cowboys, eddie, storms, tony, hurricane, weather, troy, apocalypse, rocky, spraying,
+raining, uncooperative, villains, catastrophic, opponents, contends, meteorologist,
+plumbing …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole focuses on taxation and its perceived benefits, as seen in discussions
+about tax cuts and economic measures that aim to improve public welfare. In contrast,
+the negative pole is characterized by references to disasters and negative outcomes,
+indicating a bleak economic perspective.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 10
+------------------------------------------------------------------------------------------------
+Axis: Perceptions of Media and Reality
+High pole: Extraordinary and Uncanny Experiences
+Low pole: Television and Cultural Critique
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+extraordinary, uncanny, terrifying, absurdity, insane, fearless, monstrous
+
+Low keywords:
+television, broadcast, episodes, network, sitcoms, streaming, self-scrutiny
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+spider, mccarthy, lewis, cautiously, extraordinary, monstrous, disappointed, uncanny,
+reid, absurdity, insane, terrifying, atypical, hefty, diana, hamilton, freaked, chances
+…(+7)
+
+Negative terms (preview):
+channeling, episodes, channel, talk-show, channels, roaming, tv, television, sitcoms,
+spanning, broadcast, tv's, shows, telecast, television's, docket, engrossing, streaming
+…(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes extraordinary and uncanny experiences, often highlighting
+mental illness and surreal narratives, as seen in excerpts discussing films and
+theatrical productions. In contrast, the negative pole critiques television's impact on
+culture and self-reflection, focusing on its influence on reading and societal values.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 11
+------------------------------------------------------------------------------------------------
+Axis: Fashion and Style Dynamics
+High pole: Positive Fashion Trends
+Low pole: Negative Cultural Conflicts
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+fashions, clothing, stylists, outfits, textures, wardrobe, dressing
+
+Low keywords:
+pivotal, clashes, disputes, rivalry, battling, showdown, sparked
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+fashions, stylist, texture, fashion, clothing, dresser, dressed, textures, outfit, silk,
+dresses, cloth, dressing, t-shirts, wardrobe, dress, tailored, outfits …(+7)
+
+Negative terms (preview):
+pivotal, provincial, chronicle, central, shootout, kidney, buzz, convened, spike,
+harper, lively, clashes, clashed, disputes, rivalry, slamming, strife, battling …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole is characterized by terms related to fashion, clothing, and style, as
+seen in excerpts discussing designers and fashion shows. The negative pole features
+terms associated with conflict and rivalry, indicating a focus on cultural disputes
+rather than fashion itself.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 12
+------------------------------------------------------------------------------------------------
+Axis: Cultural Engagement vs. Celebrity Focus
+High pole: Cultural Appreciation
+Low pole: Celebrity Obsession
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+orchestra, performance, adaptation, history, artistic, music, dance, literature
+
+Low keywords:
+celebrity, auditions, appearances, interviews, famous, stories, observations, anecdotes
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+sec, sonic, usc, rotten, dread, buzzing, mild, northwest, homicidal, fm, psyche, uc,
+buzz, psychopathic, utah, nw, des, sunshine …(+7)
+
+Negative terms (preview):
+celebrity, auditions, celebrities, appearances, comprehension, actor's, evidence,
+anecdotes, observations, witnessed, interviews, estimates, noticing, millions, eluded,
+volunteered, jeremy, jamie …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole excerpts highlight cultural events, performances, and artistic
+achievements, emphasizing a deep engagement with the arts. In contrast, the negative
+pole excerpts focus on celebrity culture, auditions, and personal anecdotes, indicating
+a superficial engagement with cultural narratives.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 13
+------------------------------------------------------------------------------------------------
+Axis: Mental Health and Perception
+High pole: Paranoia and Hallucinations
+Low pole: Recognition and Acclaim
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+paranoid, ghosts, schizophrenic, visions, hallucinations, entertain, nerves
+
+Low keywords:
+awards, nominations, accolades, gala, expedition, circular, centerpiece
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+paranoid, ghosts, quinn, bathe, paranoia, propensity, prop, franchise, spoiled, bathing,
+preserve, salt, ghost, ken, smoke, mike, shooter, burying …(+7)
+
+Negative terms (preview):
+expedition, spree, circles, awards, bicycle, circular, sa, gateway, stroll, gala,
+circle, lincoln, wheel, mit, laureate, outset, south, centerpiece …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole is characterized by terms related to mental health issues,
+particularly paranoia and hallucinations, as seen in excerpts discussing paranoid
+schizophrenia and its effects. In contrast, the negative pole focuses on recognition and
+accolades, highlighting achievements and events that lack the psychological distress
+present in the high pole. This distinction suggests a clear thematic divide between
+mental health struggles and societal recognition.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+
+================================================================================================
+TOPIC 14
+------------------------------------------------------------------------------------------------
+Axis: Masculinity vs. Emotional Vulnerability
+High pole: Assertive Masculinity
+Low pole: Emotional Sensitivity
+Confidence: 0.85    Quality: coherent
+------------------------------------------------------------------------------------------------
+High keywords:
+fathers, custody, handle, turnovers, positions, tackle, dispatch
+
+Low keywords:
+cynical, sympathetic, songwriting, mythology, passionate, empathy, enlightened
+------------------------------------------------------------------------------------------------
+Positive terms (preview):
+fathers, males, handle, handling, positions, rounds, hughes, custody, turnovers,
+barrels, manhunt, charlie, tackle, administrations, sights, stages, gunman, helicopters
+…(+7)
+
+Negative terms (preview):
+muse, cynical, songwriting, songwriter, sympathetic, authored, singer-songwriter,
+passionately, conscientious, convinced, enlightened, virtue, cynicism, believer, mythic,
+persuaded, awoke, mythology …(+7)
+------------------------------------------------------------------------------------------------
+Notes:
+The positive pole emphasizes assertive and action-oriented terms associated with
+masculinity and responsibility, as seen in excerpts discussing sports and parental
+roles. In contrast, the negative pole focuses on emotional sensitivity and artistic
+expression, highlighting vulnerability and introspection, which is reflected in the
+excerpts about mental health and personal struggles.
+------------------------------------------------------------------------------------------------
+Error:
+nan
+================================================================================================
+

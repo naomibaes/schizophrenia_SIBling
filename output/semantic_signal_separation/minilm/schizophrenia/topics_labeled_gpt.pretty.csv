@@ -1,0 +1,317 @@
+topic,model,temperature,axis_label,high_pole_label,low_pole_label,high_keywords,low_keywords,notes,confidence,quality,error,raw_response,positive_terms,negative_terms,high_keywords_list,low_keywords_list,high_kw_preview,low_kw_preview,pos_terms_preview,neg_terms_preview
+0,gpt_4o_mini,0.2,Perceptions of Safety and Community,Positive Community Engagement,Concerns Over Violence,"[""community"", ""engagement"", ""support"", ""togetherness"", ""celebration"", ""history""]","[""shootings"", ""violence"", ""fear"", ""mental health"", ""gun control"", ""terror""]","The positive excerpts highlight community events and personal
+connections, emphasizing a sense of safety and engagement. In
+contrast, the negative excerpts focus on violence, mental health
+issues, and gun-related incidents, reflecting societal fears and
+concerns.",0.85,coherent,,"{
+  ""axis_label"": ""Perceptions of Safety and Community"",
+  ""high_pole_label"": ""Positive Community Engagement"",
+  ""low_pole_label"": ""Concerns Over Violence"",
+  ""high_keywords"": [
+    ""community"",
+    ""engagement"",
+    ""support"",
+    ""togetherness"",
+    ""celebration"",
+    ""history""
+  ],
+  ""low_keywords"": [
+    ""shootings"",
+    ""violence"",
+    ""fear"",
+    ""mental health"",
+    ""gun control"",
+    ""terror""
+  ],
+  ""notes"": ""The positive excerpts highlight community events and personal connections, emphasizing a sense of safety and engagement. In contrast, the negative excerpts focus on violence, mental health issues, and gun-related incidents, reflecting societal fears and concerns."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","toll, melanie, marie, clayton, lane, manning, texas, derek, lynn, maria, cambridge, mash, houston, manchester, oakland, hub, ferguson, maine, tx, austin, palmer, medieval, meg, bridge, bridges","shootings, shooting, ross, knitting, placebo, shaw, placebos, needles, placebo-controlled, neuropsychiatry, shooter's, prudent, terroristic, prolactin, firearm, pragmatic, booze, shoots, pfizer's, blistering, pfizer, neuropsychiatric, kaczynski's, gun-control, rifles","['community', 'engagement', 'support', 'togetherness', 'celebration', 'history']","['shootings', 'violence', 'fear', 'mental health', 'gun control', 'terror']","community, engagement, support, togetherness, celebration, history","shootings, violence, fear, mental health, gun control, terror","toll, melanie, marie, clayton, lane, manning, texas, derek, lynn, maria …(+15)","shootings, shooting, ross, knitting, placebo, shaw, placebos, needles, placebo-controlled, neuropsychiatry …(+15)"
+1,gpt_4o_mini,0.2,Political Engagement vs. Immigration Issues,Political Participation,Immigration Challenges,"[""polls"", ""elections"", ""voters"", ""campaigning"", ""candidates"", ""electorate""]","[""immigration"", ""deportation"", ""refugee"", ""undocumented"", ""visa"", ""relocation""]","The positive pole is characterized by terms related to political
+processes and voter engagement, as seen in excerpts discussing
+elections and public opinion. In contrast, the negative pole focuses
+on immigration-related challenges, highlighting issues faced by
+migrants and refugees, which are less about political participation
+and more about legal and social struggles.",0.85,coherent,,"{
+  ""axis_label"": ""Political Engagement vs. Immigration Issues"",
+  ""high_pole_label"": ""Political Participation"",
+  ""low_pole_label"": ""Immigration Challenges"",
+  ""high_keywords"": [""polls"", ""elections"", ""voters"", ""campaigning"", ""candidates"", ""electorate""],
+  ""low_keywords"": [""immigration"", ""deportation"", ""refugee"", ""undocumented"", ""visa"", ""relocation""],
+  ""notes"": ""The positive pole is characterized by terms related to political processes and voter engagement, as seen in excerpts discussing elections and public opinion. In contrast, the negative pole focuses on immigration-related challenges, highlighting issues faced by migrants and refugees, which are less about political participation and more about legal and social struggles."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","polls, polled, polling, elections, election, campaigning, poll, ballots, mcdonnell, clinton, sanders, ballot, voters, lindsey, electorate, campaigns, surveyed, pounded, electoral, reelection, mccain, nominees, kerry, candidates, voter","emigrated, deportation, undocumented, extradition, immigrant, tampabay, fti, migrants, patent, outlet, acp, abroad, fixture, reactive, reimbursement, relocation, immigration, evp, reintegration, migrant, dvd, reimburse, immigrants, refugee, visa","['polls', 'elections', 'voters', 'campaigning', 'candidates', 'electorate']","['immigration', 'deportation', 'refugee', 'undocumented', 'visa', 'relocation']","polls, elections, voters, campaigning, candidates, electorate","immigration, deportation, refugee, undocumented, visa, relocation","polls, polled, polling, elections, election, campaigning, poll, ballots, mcdonnell, clinton …(+15)","emigrated, deportation, undocumented, extradition, immigrant, tampabay, fti, migrants, patent, outlet …(+15)"
+2,gpt_4o_mini,0.2,Mental Health and Treatment Perspectives,Positive Mental Health Outcomes,Negative Mental Health Experiences,"[""clinical-stage"", ""psychometric"", ""pharmacokinetics"", ""cognitive benefit"", ""treatment"", ""neuropsychiatric"", ""memory"", ""youthful""]","[""panic disorder"", ""mental illness"", ""delusions"", ""suffering"", ""incompetent"", ""disgruntled"", ""sickened"", ""entitled""]","The positive pole emphasizes advancements in mental health treatment
+and cognitive benefits, as seen in excerpts discussing clinical
+studies and positive outcomes. In contrast, the negative pole
+highlights struggles with mental illness, including panic disorders
+and delusions, reflecting a more pessimistic view of mental health
+experiences.",0.85,coherent,,"{
+  ""axis_label"": ""Mental Health and Treatment Perspectives"",
+  ""high_pole_label"": ""Positive Mental Health Outcomes"",
+  ""low_pole_label"": ""Negative Mental Health Experiences"",
+  ""high_keywords"": [""clinical-stage"", ""psychometric"", ""pharmacokinetics"", ""cognitive benefit"", ""treatment"", ""neuropsychiatric"", ""memory"", ""youthful""],
+  ""low_keywords"": [""panic disorder"", ""mental illness"", ""delusions"", ""suffering"", ""incompetent"", ""disgruntled"", ""sickened"", ""entitled""],
+  ""notes"": ""The positive pole emphasizes advancements in mental health treatment and cognitive benefits, as seen in excerpts discussing clinical studies and positive outcomes. In contrast, the negative pole highlights struggles with mental illness, including panic disorders and delusions, reflecting a more pessimistic view of mental health experiences."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","nelson, motel, forearm, serving, motels, bp, pharmacokinetic, pharmacokinetics, minneapolis, sergeant, clinical-stage, serve, lp, psychometric, youthful, moderate-to-severe, pounding, waitress, shaw, muscle, bpd, neuromuscular, saxophonist, clinical, nightclub","highland, andrews, nicholas, witches, malcolm, anthony, ions, phillip, theresa, heinous, disgruntled, simon, joan, sickle, charity, nichols, ion, charities, entitled, land, dirt, philip, sickened, andrew, witch","['clinical-stage', 'psychometric', 'pharmacokinetics', 'cognitive benefit', 'treatment', 'neuropsychiatric', 'memory', 'youthful']","['panic disorder', 'mental illness', 'delusions', 'suffering', 'incompetent', 'disgruntled', 'sickened', 'entitled']","clinical-stage, psychometric, pharmacokinetics, cognitive benefit, treatment, neuropsychiatric …(+2)","panic disorder, mental illness, delusions, suffering, incompetent, disgruntled …(+2)","nelson, motel, forearm, serving, motels, bp, pharmacokinetic, pharmacokinetics, minneapolis, sergeant …(+15)","highland, andrews, nicholas, witches, malcolm, anthony, ions, phillip, theresa, heinous …(+15)"
+3,gpt_4o_mini,0.2,Celebration vs. Mundanity,Celebratory and Honoring,Routine and Preparation,"[""awards"", ""honoring"", ""celebrated"", ""prominence"", ""eccentric"", ""holidays"", ""laureate""]","[""preparation"", ""necessities"", ""responsibilities"", ""guidance"", ""furnished"", ""consultation"", ""mortgage""]","The positive pole emphasizes themes of celebration, recognition, and
+honor, as seen in the excerpts discussing awards and mental health
+advocacy. In contrast, the negative pole focuses on mundane tasks and
+responsibilities, highlighting a lack of excitement or recognition in
+daily life.",0.85,coherent,,"{
+  ""axis_label"": ""Celebration vs. Mundanity"",
+  ""high_pole_label"": ""Celebratory and Honoring"",
+  ""low_pole_label"": ""Routine and Preparation"",
+  ""high_keywords"": [""awards"", ""honoring"", ""celebrated"", ""prominence"", ""eccentric"", ""holidays"", ""laureate""],
+  ""low_keywords"": [""preparation"", ""necessities"", ""responsibilities"", ""guidance"", ""furnished"", ""consultation"", ""mortgage""],
+  ""notes"": ""The positive pole emphasizes themes of celebration, recognition, and honor, as seen in the excerpts discussing awards and mental health advocacy. In contrast, the negative pole focuses on mundane tasks and responsibilities, highlighting a lack of excitement or recognition in daily life."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","pumpkin, dots, gardner, devils, sid, aphasia, caroline, dot, apa, awards, hurricanes, awardees, sidonia, honoring, saint, prominence, celebrated, carmel, holidays, advent, year-round, medal, mason, laureate, eccentric","dishes, refined, tuna, necessities, butcher, intending, preparation, furnished, bathtub, bone, guidance, instruction, pre-specified, chop, sink, chopped, preparing, mortgage, consultation, board-and-care, caregiver, quilt, responsibilities, boardroom, furnishings","['awards', 'honoring', 'celebrated', 'prominence', 'eccentric', 'holidays', 'laureate']","['preparation', 'necessities', 'responsibilities', 'guidance', 'furnished', 'consultation', 'mortgage']","awards, honoring, celebrated, prominence, eccentric, holidays …(+1)","preparation, necessities, responsibilities, guidance, furnished, consultation …(+1)","pumpkin, dots, gardner, devils, sid, aphasia, caroline, dot, apa, awards …(+15)","dishes, refined, tuna, necessities, butcher, intending, preparation, furnished, bathtub, bone …(+15)"
+4,gpt_4o_mini,0.2,Cultural Engagement vs. Isolation,Cinematic Appreciation,Mental Health Struggles,"[""cinema"", ""films"", ""kindness"", ""satisfaction"", ""storytelling"", ""emotional connection""]","[""mental illness"", ""isolation"", ""suicide"", ""stalking"", ""criminal behavior"", ""psychosis""]","The positive pole emphasizes a deep appreciation for cinema and
+storytelling, highlighting emotional connections and satisfaction
+derived from films. In contrast, the negative pole focuses on mental
+health struggles, isolation, and criminal behavior, indicating a lack
+of engagement with cultural or social narratives.",0.85,coherent,,"{
+  ""axis_label"": ""Cultural Engagement vs. Isolation"",
+  ""high_pole_label"": ""Cinematic Appreciation"",
+  ""low_pole_label"": ""Mental Health Struggles"",
+  ""high_keywords"": [""cinema"", ""films"", ""kindness"", ""satisfaction"", ""storytelling"", ""emotional connection""],
+  ""low_keywords"": [""mental illness"", ""isolation"", ""suicide"", ""stalking"", ""criminal behavior"", ""psychosis""],
+  ""notes"": ""The positive pole emphasizes a deep appreciation for cinema and storytelling, highlighting emotional connections and satisfaction derived from films. In contrast, the negative pole focuses on mental health struggles, isolation, and criminal behavior, indicating a lack of engagement with cultural or social narratives."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","indifferent, films, cinema, movies, nc, scott, princess, indifference, asheville, mchenry, movie, diana, campbell, actor, menace, kindness, kimberly, jewel, marshall, sensibility, cynical, montgomery, charleston, cape, jason","genotyping, ywca, novo, nyse, forming, yeast, ortiz, newyork, timber, perez, founders, ritual, establishment, forth, contemplate, emerged, seminar, grassroots, developmental, blog, paula, stake, basement, weber, embryo","['cinema', 'films', 'kindness', 'satisfaction', 'storytelling', 'emotional connection']","['mental illness', 'isolation', 'suicide', 'stalking', 'criminal behavior', 'psychosis']","cinema, films, kindness, satisfaction, storytelling, emotional connection","mental illness, isolation, suicide, stalking, criminal behavior, psychosis","indifferent, films, cinema, movies, nc, scott, princess, indifference, asheville, mchenry …(+15)","genotyping, ywca, novo, nyse, forming, yeast, ortiz, newyork, timber, perez …(+15)"
+5,gpt_4o_mini,0.2,Health and Wellness Perspectives,Positive Health Engagement,Negative Health Concerns,"[""exercising"", ""fitness"", ""tracking"", ""workout"", ""obesity"", ""aerobics"", ""accelerated""]","[""neuropathy"", ""difficult-to-treat"", ""warned"", ""caution"", ""schizophrenia"", ""neurodegeneration"", ""harm""]","The positive pole emphasizes active engagement in health and fitness
+activities, as seen in terms like 'exercising' and 'fitness.' In
+contrast, the negative pole focuses on health concerns and warnings
+related to serious conditions, such as 'neuropathy' and
+'schizophrenia,' indicating a lack of positive health engagement.",0.85,coherent,,"{
+  ""axis_label"": ""Health and Wellness Perspectives"",
+  ""high_pole_label"": ""Positive Health Engagement"",
+  ""low_pole_label"": ""Negative Health Concerns"",
+  ""high_keywords"": [
+    ""exercising"",
+    ""fitness"",
+    ""tracking"",
+    ""workout"",
+    ""obesity"",
+    ""aerobics"",
+    ""accelerated""
+  ],
+  ""low_keywords"": [
+    ""neuropathy"",
+    ""difficult-to-treat"",
+    ""warned"",
+    ""caution"",
+    ""schizophrenia"",
+    ""neurodegeneration"",
+    ""harm""
+  ],
+  ""notes"": ""The positive pole emphasizes active engagement in health and fitness activities, as seen in terms like 'exercising' and 'fitness.' In contrast, the negative pole focuses on health concerns and warnings related to serious conditions, such as 'neuropathy' and 'schizophrenia,' indicating a lack of positive health engagement."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","exercising, abdominal, accelerated, tracking, belly, fitness, signal, trajectories, bicycles, radios, signals, stomach, obesity, exercise, structures, aerobics, aerobic, cycling, waistband, traces, torso, billboards, achieves, accelerates, workout","hyde, advises, aid, neuropathic, nathan, warned, cautioned, bet, neuropathy, baths, non-clinical, dig, difficult-to-treat, neurologists, ross, neurodegeneration, pot, harmed, galvanized, afraid, warns, chen, caution, pg, neurosurgery","['exercising', 'fitness', 'tracking', 'workout', 'obesity', 'aerobics', 'accelerated']","['neuropathy', 'difficult-to-treat', 'warned', 'caution', 'schizophrenia', 'neurodegeneration', 'harm']","exercising, fitness, tracking, workout, obesity, aerobics …(+1)","neuropathy, difficult-to-treat, warned, caution, schizophrenia, neurodegeneration …(+1)","exercising, abdominal, accelerated, tracking, belly, fitness, signal, trajectories, bicycles, radios …(+15)","hyde, advises, aid, neuropathic, nathan, warned, cautioned, bet, neuropathy, baths …(+15)"
+6,gpt_4o_mini,0.2,Legislative Actions and Criminal Justice,Support for Legislative Reforms,Critique of Incarceration Practices,"[""bipartisan"", ""legislative"", ""mental health"", ""coverage"", ""principles"", ""policymakers"", ""fairness"", ""repeal""]","[""incarceration"", ""jailing"", ""prisons"", ""inmates"", ""deportation"", ""criminal justice"", ""mental illness"", ""discrimination""]","The positive pole excerpts focus on legislative efforts to improve
+mental health coverage and bipartisan support for reforms, emphasizing
+principles of fairness and equality. In contrast, the negative pole
+excerpts highlight issues related to incarceration, discrimination,
+and the challenges faced by individuals within the criminal justice
+system, indicating a critique of current practices.",0.85,coherent,,"{
+  ""axis_label"": ""Legislative Actions and Criminal Justice"",
+  ""high_pole_label"": ""Support for Legislative Reforms"",
+  ""low_pole_label"": ""Critique of Incarceration Practices"",
+  ""high_keywords"": [
+    ""bipartisan"",
+    ""legislative"",
+    ""mental health"",
+    ""coverage"",
+    ""principles"",
+    ""policymakers"",
+    ""fairness"",
+    ""repeal""
+  ],
+  ""low_keywords"": [
+    ""incarceration"",
+    ""jailing"",
+    ""prisons"",
+    ""inmates"",
+    ""deportation"",
+    ""criminal justice"",
+    ""mental illness"",
+    ""discrimination""
+  ],
+  ""notes"": ""The positive pole excerpts focus on legislative efforts to improve mental health coverage and bipartisan support for reforms, emphasizing principles of fairness and equality. In contrast, the negative pole excerpts highlight issues related to incarceration, discrimination, and the challenges faced by individuals within the criminal justice system, indicating a critique of current practices."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","repeal, bst, legislative, crawford, senate, commits, bipolar, union, criticisms, veto, diagram, principles, complements, linkage, karl, objections, beta, policymakers, rave, rail, memorandum, critic, complementary, jointly, ted","unfit, cages, jailed, incarcerated, jailing, jail, inmates, mckee, prisons, arena, fled, mike, paralyzed, incarcerate, volunteering, hospitalized, prison, fleeing, drugmaker, cracking, crack, jails, paralysis, drugmakers, run-in","['bipartisan', 'legislative', 'mental health', 'coverage', 'principles', 'policymakers', 'fairness', 'repeal']","['incarceration', 'jailing', 'prisons', 'inmates', 'deportation', 'criminal justice', 'mental illness', 'discrimination']","bipartisan, legislative, mental health, coverage, principles, policymakers …(+2)","incarceration, jailing, prisons, inmates, deportation, criminal justice …(+2)","repeal, bst, legislative, crawford, senate, commits, bipolar, union, criticisms, veto …(+15)","unfit, cages, jailed, incarcerated, jailing, jail, inmates, mckee, prisons, arena …(+15)"
+7,gpt_4o_mini,0.2,Heat and Well-being,Positive Heat Effects,Negative Heat Associations,"[""wellness"", ""energy"", ""heating"", ""warmth"", ""sunlight"", ""alleviate"", ""hyperglycemia""]","[""mental illness"", ""schizophrenia"", ""anxiety"", ""depression"", ""frustrations"", ""coping skills""]","The positive pole emphasizes the beneficial aspects of heat and
+wellness, with terms like 'energy' and 'alleviate' suggesting a focus
+on health and vitality. In contrast, the negative pole highlights the
+struggles associated with mental illness and societal issues, with
+terms like 'schizophrenia' and 'frustrations' indicating a lack of
+positive outcomes.",0.85,coherent,,"{
+  ""axis_label"": ""Heat and Well-being"",
+  ""high_pole_label"": ""Positive Heat Effects"",
+  ""low_pole_label"": ""Negative Heat Associations"",
+  ""high_keywords"": [""wellness"", ""energy"", ""heating"", ""warmth"", ""sunlight"", ""alleviate"", ""hyperglycemia""],
+  ""low_keywords"": [""mental illness"", ""schizophrenia"", ""anxiety"", ""depression"", ""frustrations"", ""coping skills""],
+  ""notes"": ""The positive pole emphasizes the beneficial aspects of heat and wellness, with terms like 'energy' and 'alleviate' suggesting a focus on health and vitality. In contrast, the negative pole highlights the struggles associated with mental illness and societal issues, with terms like 'schizophrenia' and 'frustrations' indicating a lack of positive outcomes."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","hypothermia, energy, dreary, wang, wellness, alleviate, heating, fairfax, shining, sunny, energetic, coffee, baking, energies, minneapolis, nap, warmth, sunlight, burns, kramer, josh, hyperglycemia, friedman, davis, aripiprazole","lancaster, concomitant, potato, potatoes, varney, commissioners, commission, catherine, cannabidiol, delegates, commission's, naval, co-director, vna, nuns, windsor, mcclellan, charlotte, carney, camaraderie, clientele, novartis, snp, pilot, directors","['wellness', 'energy', 'heating', 'warmth', 'sunlight', 'alleviate', 'hyperglycemia']","['mental illness', 'schizophrenia', 'anxiety', 'depression', 'frustrations', 'coping skills']","wellness, energy, heating, warmth, sunlight, alleviate …(+1)","mental illness, schizophrenia, anxiety, depression, frustrations, coping skills","hypothermia, energy, dreary, wang, wellness, alleviate, heating, fairfax, shining, sunny …(+15)","lancaster, concomitant, potato, potatoes, varney, commissioners, commission, catherine, cannabidiol, delegates …(+15)"
+8,gpt_4o_mini,0.2,Music and Emotional Expression,Positive Musical Engagement,Negative Personal Experiences,"[""conductor"", ""emotion"", ""music"", ""creativity"", ""performance"", ""imagination"", ""beauty""]","[""families"", ""lifestyles"", ""mental illness"", ""obesity"", ""genetics"", ""problems"", ""anxiety""]","The positive pole excerpts emphasize the emotional and creative
+aspects of music, highlighting performances and the beauty of musical
+expression. In contrast, the negative pole excerpts focus on personal
+struggles, family issues, and mental health, indicating a lack of
+positive engagement with music or emotional expression.",0.85,coherent,,"{
+  ""axis_label"": ""Music and Emotional Expression"",
+  ""high_pole_label"": ""Positive Musical Engagement"",
+  ""low_pole_label"": ""Negative Personal Experiences"",
+  ""high_keywords"": [
+    ""conductor"",
+    ""emotion"",
+    ""music"",
+    ""creativity"",
+    ""performance"",
+    ""imagination"",
+    ""beauty""
+  ],
+  ""low_keywords"": [
+    ""families"",
+    ""lifestyles"",
+    ""mental illness"",
+    ""obesity"",
+    ""genetics"",
+    ""problems"",
+    ""anxiety""
+  ],
+  ""notes"": ""The positive pole excerpts emphasize the emotional and creative aspects of music, highlighting performances and the beauty of musical expression. In contrast, the negative pole excerpts focus on personal struggles, family issues, and mental health, indicating a lack of positive engagement with music or emotional expression."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","flea, powder, hepatitis, morse, percussion, col, conductor, directive, dewitt, oxide, litter, precipitated, anticoagulant, congestion, lead, pd, analytical, serum, acronym, concentrations, mri, irf-reputation, columns, fm, melodies","divestitures, families, mcgovern, believable, jessica, lifestyles, casinos, defy, gala, jason, supernatural, geneticists, lifesaving, growers, jeff, eyewitnesses, resorts, dream, mchenry, spectacle, surgeries, lifestyle, goldberg, palsy, regenerative","['conductor', 'emotion', 'music', 'creativity', 'performance', 'imagination', 'beauty']","['families', 'lifestyles', 'mental illness', 'obesity', 'genetics', 'problems', 'anxiety']","conductor, emotion, music, creativity, performance, imagination …(+1)","families, lifestyles, mental illness, obesity, genetics, problems …(+1)","flea, powder, hepatitis, morse, percussion, col, conductor, directive, dewitt, oxide …(+15)","divestitures, families, mcgovern, believable, jessica, lifestyles, casinos, defy, gala, jason …(+15)"
+9,gpt_4o_mini,0.2,Mental Health and Treatment Perspectives,Supportive Mental Health Narratives,Negative Mental Health Experiences,"[""schizophrenia"", ""treatment"", ""support"", ""community health"", ""mental competence"", ""care""]","[""bipolar disorder"", ""depression"", ""mental breakdown"", ""incompetency"", ""drug abuse"", ""violence""]","The positive pole excerpts emphasize supportive narratives around
+mental health treatment and community care, highlighting the
+importance of understanding and addressing mental health issues. In
+contrast, the negative pole excerpts focus on personal struggles with
+mental illness, including violence and breakdowns, indicating a more
+distressing perspective on mental health.",0.85,coherent,,"{
+  ""axis_label"": ""Mental Health and Treatment Perspectives"",
+  ""high_pole_label"": ""Supportive Mental Health Narratives"",
+  ""low_pole_label"": ""Negative Mental Health Experiences"",
+  ""high_keywords"": [""schizophrenia"", ""treatment"", ""support"", ""community health"", ""mental competence"", ""care""],
+  ""low_keywords"": [""bipolar disorder"", ""depression"", ""mental breakdown"", ""incompetency"", ""drug abuse"", ""violence""],
+  ""notes"": ""The positive pole excerpts emphasize supportive narratives around mental health treatment and community care, highlighting the importance of understanding and addressing mental health issues. In contrast, the negative pole excerpts focus on personal struggles with mental illness, including violence and breakdowns, indicating a more distressing perspective on mental health."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","farmington, ms, paycheck, azn, ml, murphy, pc, msn, murphy's, tyler, nixon, monk, machines, nathan, oliver, alexza, hayes, mcgovern, czar, obstetrics, machine, gpcrs, nina, mr, kgb","becker, jar, bears, abbvie, tennis, irving, leather, von, courtney, leonard, jill, bonds, plasma, baseball, jennifer, barnes, kathryn, marc, kenneth, defense, jars, nexus, tend, brooks, deland","['schizophrenia', 'treatment', 'support', 'community health', 'mental competence', 'care']","['bipolar disorder', 'depression', 'mental breakdown', 'incompetency', 'drug abuse', 'violence']","schizophrenia, treatment, support, community health, mental competence, care","bipolar disorder, depression, mental breakdown, incompetency, drug abuse, violence","farmington, ms, paycheck, azn, ml, murphy, pc, msn, murphy's, tyler …(+15)","becker, jar, bears, abbvie, tennis, irving, leather, von, courtney, leonard …(+15)"
+10,gpt_4o_mini,0.2,Media and Public Perception,Positive Media Engagement,Negative Public Sentiment,"[""celebrity"", ""publications"", ""magazines"", ""news-releases"", ""entertainment"", ""media"", ""events""]","[""trucks"", ""battlefield"", ""mind-altering"", ""camps"", ""vehicles"", ""intimidation"", ""isolation""]","The positive pole is characterized by terms related to media,
+celebrity culture, and public engagement, as seen in excerpts
+discussing entertainment events and media interactions. The negative
+pole features terms associated with conflict, isolation, and negative
+public sentiment, reflecting a more critical view of societal issues.",0.85,coherent,,"{
+  ""axis_label"": ""Media and Public Perception"",
+  ""high_pole_label"": ""Positive Media Engagement"",
+  ""low_pole_label"": ""Negative Public Sentiment"",
+  ""high_keywords"": [
+    ""celebrity"",
+    ""publications"",
+    ""magazines"",
+    ""news-releases"",
+    ""entertainment"",
+    ""media"",
+    ""events""
+  ],
+  ""low_keywords"": [
+    ""trucks"",
+    ""battlefield"",
+    ""mind-altering"",
+    ""camps"",
+    ""vehicles"",
+    ""intimidation"",
+    ""isolation""
+  ],
+  ""notes"": ""The positive pole is characterized by terms related to media, celebrity culture, and public engagement, as seen in excerpts discussing entertainment events and media interactions. The negative pole features terms associated with conflict, isolation, and negative public sentiment, reflecting a more critical view of societal issues."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","stern, magazines, cheryl, magazine, simmons, loughner, tabloid, celebrity, harvey, magazine's, signed, news-releases, wesley, katie, tacked, chest, enrollment, wednesdays, hugged, euros, unpublished, publications, mcguire, nm, dennis","trucks, ai, mind-altering, playground, valley, campsite, facilitator, camps, truck, mastermind, camp, trail, battlefield, gm, factories, cgi-bin, ada, fticonsulting, cgi-s, vehicles, vigilance, roadside, minivan, garage, wheel","['celebrity', 'publications', 'magazines', 'news-releases', 'entertainment', 'media', 'events']","['trucks', 'battlefield', 'mind-altering', 'camps', 'vehicles', 'intimidation', 'isolation']","celebrity, publications, magazines, news-releases, entertainment, media …(+1)","trucks, battlefield, mind-altering, camps, vehicles, intimidation …(+1)","stern, magazines, cheryl, magazine, simmons, loughner, tabloid, celebrity, harvey, magazine's …(+15)","trucks, ai, mind-altering, playground, valley, campsite, facilitator, camps, truck, mastermind …(+15)"
+11,gpt_4o_mini,0.2,Civic Engagement and Alienation,Active Participation and Sacrifice,Disconnection and Passivity,"[""vested"", ""passions"", ""federal"", ""sacrifices"", ""reintegration"", ""indigenous"", ""beneficiaries""]","[""desk"", ""mute"", ""school-age"", ""portable"", ""teen-age"", ""typing""]","The positive pole emphasizes active civic engagement, sacrifices for
+community, and the reintegration of marginalized groups, as seen in
+excerpts discussing frontier settlements and immigrant experiences. In
+contrast, the negative pole reflects disconnection and passivity, with
+terms related to mundane, isolated activities and a lack of
+engagement.",0.85,coherent,,"{
+  ""axis_label"": ""Civic Engagement and Alienation"",
+  ""high_pole_label"": ""Active Participation and Sacrifice"",
+  ""low_pole_label"": ""Disconnection and Passivity"",
+  ""high_keywords"": [""vested"", ""passions"", ""federal"", ""sacrifices"", ""reintegration"", ""indigenous"", ""beneficiaries""],
+  ""low_keywords"": [""desk"", ""mute"", ""school-age"", ""portable"", ""teen-age"", ""typing""],
+  ""notes"": ""The positive pole emphasizes active civic engagement, sacrifices for community, and the reintegration of marginalized groups, as seen in excerpts discussing frontier settlements and immigrant experiences. In contrast, the negative pole reflects disconnection and passivity, with terms related to mundane, isolated activities and a lack of engagement."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","vested, passions, federal, contrasts, frontiers, flags, beneficiary, sacrifices, recruit, traders, western, ineligible, reintegration, motives, regimens, factions, beneficiaries, regimen, extradition, indigenous, whites, sacrificed, emblematic, ortiz, alienation","desk, popping, clout, desks, speech, throat, lap, spree, sofa, speaker, swallowing, school-age, bedridden, mute, laptop, keyboard, coma, dent, typing, aloud, mattress, portable, teen-age, bacterial, slide","['vested', 'passions', 'federal', 'sacrifices', 'reintegration', 'indigenous', 'beneficiaries']","['desk', 'mute', 'school-age', 'portable', 'teen-age', 'typing']","vested, passions, federal, sacrifices, reintegration, indigenous …(+1)","desk, mute, school-age, portable, teen-age, typing","vested, passions, federal, contrasts, frontiers, flags, beneficiary, sacrifices, recruit, traders …(+15)","desk, popping, clout, desks, speech, throat, lap, spree, sofa, speaker …(+15)"
+12,gpt_4o_mini,0.2,Mental Health and Treatment Perspectives,Positive Mental Health Outcomes,Negative Mental Health Issues,"[""infertility"", ""electroconvulsive"", ""schizophrenia"", ""mental illness"", ""stimulation"", ""care"", ""treatment"", ""research""]","[""schizophrenia"", ""delusional disorder"", ""mental health"", ""insanity"", ""disorder"", ""violence"", ""cognitive impairment"", ""crisis""]","The positive pole excerpts focus on advancements in mental health
+research and treatment, highlighting positive outcomes and the
+importance of care. In contrast, the negative pole excerpts emphasize
+mental health crises, disorders, and the implications of untreated
+conditions, indicating a more pessimistic view of mental health
+issues.",0.85,coherent,,"{
+  ""axis_label"": ""Mental Health and Treatment Perspectives"",
+  ""high_pole_label"": ""Positive Mental Health Outcomes"",
+  ""low_pole_label"": ""Negative Mental Health Issues"",
+  ""high_keywords"": [
+    ""infertility"",
+    ""electroconvulsive"",
+    ""schizophrenia"",
+    ""mental illness"",
+    ""stimulation"",
+    ""care"",
+    ""treatment"",
+    ""research""
+  ],
+  ""low_keywords"": [
+    ""schizophrenia"",
+    ""delusional disorder"",
+    ""mental health"",
+    ""insanity"",
+    ""disorder"",
+    ""violence"",
+    ""cognitive impairment"",
+    ""crisis""
+  ],
+  ""notes"": ""The positive pole excerpts focus on advancements in mental health research and treatment, highlighting positive outcomes and the importance of care. In contrast, the negative pole excerpts emphasize mental health crises, disorders, and the implications of untreated conditions, indicating a more pessimistic view of mental health issues."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","qtc, smithkline, morris, electroconvulsive, incentives, fibrillation, smith, circuits, stimulation, transmitted, tc, giving, disconcerting, lloyd, telecommunications, blanket, jennings, incentive, bribery, fence, lured, infertility, receiving, cbt, flurry","illinois, chicago, amy, examiner, il, examiner's, eagle, examiners, ave, paris, enterprise, springfield, stellar, iloperidone, museum, imaging, catalog, scholar, self-image, mammograms, alumnus, biomarker, milwaukee, museum's, augustine","['infertility', 'electroconvulsive', 'schizophrenia', 'mental illness', 'stimulation', 'care', 'treatment', 'research']","['schizophrenia', 'delusional disorder', 'mental health', 'insanity', 'disorder', 'violence', 'cognitive impairment', 'crisis']","infertility, electroconvulsive, schizophrenia, mental illness, stimulation, care …(+2)","schizophrenia, delusional disorder, mental health, insanity, disorder, violence …(+2)","qtc, smithkline, morris, electroconvulsive, incentives, fibrillation, smith, circuits, stimulation, transmitted …(+15)","illinois, chicago, amy, examiner, il, examiner's, eagle, examiners, ave, paris …(+15)"
+13,gpt_4o_mini,0.2,Mental Health and Artistic Expression,Mental Health Challenges and Crime,Literary and Musical Creativity,"[""tactics"", ""behavioral"", ""terror"", ""seclusion"", ""aggression"", ""mental illness"", ""scammers"", ""videotapes""]","[""novelist"", ""composer"", ""biographies"", ""literature"", ""manuscript"", ""songwriting"", ""poets"", ""nonfiction""]","The positive pole focuses on the challenges and criminal aspects of
+mental health, with terms like 'tactics' and 'aggression' reflecting
+serious issues. In contrast, the negative pole emphasizes artistic
+pursuits and literary creativity, as seen in the focus on novelists
+and composers, indicating a more abstract and cultural engagement.",0.85,coherent,,"{
+  ""axis_label"": ""Mental Health and Artistic Expression"",
+  ""high_pole_label"": ""Mental Health Challenges and Crime"",
+  ""low_pole_label"": ""Literary and Musical Creativity"",
+  ""high_keywords"": [""tactics"", ""behavioral"", ""terror"", ""seclusion"", ""aggression"", ""mental illness"", ""scammers"", ""videotapes""],
+  ""low_keywords"": [""novelist"", ""composer"", ""biographies"", ""literature"", ""manuscript"", ""songwriting"", ""poets"", ""nonfiction""],
+  ""notes"": ""The positive pole focuses on the challenges and criminal aspects of mental health, with terms like 'tactics' and 'aggression' reflecting serious issues. In contrast, the negative pole emphasizes artistic pursuits and literary creativity, as seen in the focus on novelists and composers, indicating a more abstract and cultural engagement."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","circus, torture, behavioral, miami, predatory, dean, terrorizing, tactics, terror, descendants, fraternity, videotapes, ucla's, floors, guards, terrorized, varsity, screens, guardians, administration's, psychotics, fbi's, elder, usc, fbi","novelist, bangor, songwriting, singer-songwriter, songwriter, joyce, composer, npr, musician, npr's, brewing, ampakine, composers, pianist, novels, compose, author's, manuscript, correspondent, writer, poets, biographies, co-author, literature, nonfiction","['tactics', 'behavioral', 'terror', 'seclusion', 'aggression', 'mental illness', 'scammers', 'videotapes']","['novelist', 'composer', 'biographies', 'literature', 'manuscript', 'songwriting', 'poets', 'nonfiction']","tactics, behavioral, terror, seclusion, aggression, mental illness …(+2)","novelist, composer, biographies, literature, manuscript, songwriting …(+2)","circus, torture, behavioral, miami, predatory, dean, terrorizing, tactics, terror, descendants …(+15)","novelist, bangor, songwriting, singer-songwriter, songwriter, joyce, composer, npr, musician, npr's …(+15)"
+14,gpt_4o_mini,0.2,Legal and Social Challenges,Legal Indictments and Social Support,Social Conflicts and Animal Welfare,"[""indicted"", ""applicant"", ""eligible"", ""depraved"", ""destitute"", ""mental health"", ""support"", ""prosecution""]","[""alliances"", ""rivalry"", ""peaceful"", ""norms"", ""geographical"", ""wildlife"", ""pets"", ""mutual""]","The positive pole focuses on legal issues such as indictments and
+social support systems, as seen in excerpts discussing indictments and
+mental health services. In contrast, the negative pole emphasizes
+social conflicts and animal welfare, with terms related to alliances
+and wildlife, indicating a focus on societal relationships rather than
+legal matters.",0.85,coherent,,"{
+  ""axis_label"": ""Legal and Social Challenges"",
+  ""high_pole_label"": ""Legal Indictments and Social Support"",
+  ""low_pole_label"": ""Social Conflicts and Animal Welfare"",
+  ""high_keywords"": [""indicted"", ""applicant"", ""eligible"", ""depraved"", ""destitute"", ""mental health"", ""support"", ""prosecution""],
+  ""low_keywords"": [""alliances"", ""rivalry"", ""peaceful"", ""norms"", ""geographical"", ""wildlife"", ""pets"", ""mutual""],
+  ""notes"": ""The positive pole focuses on legal issues such as indictments and social support systems, as seen in excerpts discussing indictments and mental health services. In contrast, the negative pole emphasizes social conflicts and animal welfare, with terms related to alliances and wildlife, indicating a focus on societal relationships rather than legal matters."",
+  ""confidence"": 0.85,
+  ""quality"": ""coherent""
+}","prospect, hernandez, indicted, naranon, tenncare, gonzalez, yates, indictment, ryan, dish, prospectus, depraved, reid, daniel, interviewer, indictments, destitute, applicant, eligible, lopez, lynch, panelist, despondent, flashback, birthday","alliances, peacefully, rivalry, south, allies, wildlife, peaceful, leash, animals, waltham, unnatural, binds, mutual, springfield, norms, rivals, oregon, geographical, rabbits, eugene, pets, alliance, hemisphere, china, geography","['indicted', 'applicant', 'eligible', 'depraved', 'destitute', 'mental health', 'support', 'prosecution']","['alliances', 'rivalry', 'peaceful', 'norms', 'geographical', 'wildlife', 'pets', 'mutual']","indicted, applicant, eligible, depraved, destitute, mental health …(+2)","alliances, rivalry, peaceful, norms, geographical, wildlife …(+2)","prospect, hernandez, indicted, naranon, tenncare, gonzalez, yates, indictment, ryan, dish …(+15)","alliances, peacefully, rivalry, south, allies, wildlife, peaceful, leash, animals, waltham …(+15)"

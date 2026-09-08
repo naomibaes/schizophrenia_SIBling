@@ -1,0 +1,48 @@
+{
+  "args": {
+    "embeddings_npy": "output/embeddings/articles_snippets/schizophrenic/minilm/doc_embeddings.npy",
+    "metadata_csv": "output/embeddings/articles_snippets/schizophrenic/minilm/metadata.csv",
+    "input_tsv": "input/schizophrenic_US_News-articles_by_ids_targetparagraphs.tsv",
+    "text_col": "article_text",
+    "out_dir": "s3_dynamic/schizophrenic/minilm_k15/global",
+    "n_components": 15,
+    "model_name": "../models/all-Mini-LM-L6-v2/",
+    "feature_importance": "combined",
+    "n_pca": 100,
+    "max_iter": 5000,
+    "ica_tol": 0.001,
+    "ica_algorithm": "parallel",
+    "ica_fun": "logcosh",
+    "ica_whiten": "unit-variance",
+    "random_state": 42,
+    "min_df": 50,
+    "max_df": 0.5,
+    "max_features": 50000,
+    "stop_words": "english",
+    "extra_stopwords": null,
+    "token_pattern": "(?u)\\b[^\\W\\d_]+(?:['-][^\\W\\d_]+)*\\b",
+    "vectorizer_text_mode": "drop_capitalized",
+    "drop_acronyms": false,
+    "drop_sentence_initial_caps": false,
+    "spacy_model": "en_core_web_sm",
+    "entity_types": "PERSON,ORG,GPE,LOC,FAC,NORP,PRODUCT,EVENT,WORK_OF_ART,LAW",
+    "also_drop_capitalized": false,
+    "top_k": 25,
+    "vocab_clean": "alpha2"
+  },
+  "shapes": {
+    "doc_embeddings": [
+      34587,
+      384
+    ],
+    "doc_topic": [
+      34587,
+      15
+    ],
+    "components": [
+      15,
+      13635
+    ],
+    "vocab_size": 13635
+  }
+}

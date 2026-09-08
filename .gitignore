@@ -1,0 +1,45 @@
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter transient state
+.ipynb_checkpoints/
+
+# Local environments and machine-specific configuration
+.venv/
+venv/
+env/
+*.env
+*.local
+.Rhistory
+.RData
+.Ruserdata
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.example.json
+
+# Temporary logs, scratch files, and local run artifacts
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.log
+tmp/
+scratch/
+
+# Credentials and private keys
+*.pem
+*.key
+*.crt
+credentials.json
+secrets.json
+
+# Local model and embedding caches
+.cache/
+model_cache/
+models/

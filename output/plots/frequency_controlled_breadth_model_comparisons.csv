@@ -1,0 +1,3 @@
+term,linear_log_likelihood,quadratic_log_likelihood,linear_aic,quadratic_aic,quadratic_minus_linear_aic,likelihood_ratio,likelihood_ratio_df,likelihood_ratio_p,comparison_supports_quadratic,primary_paper_specification
+schizophrenia,154.23644967005504,154.23648952156339,-300.4728993401101,-298.47297904312677,1.999920296983305,7.970301669502078e-05,1,0.9928768568515678,False,linear
+schizophrenic,150.77397553723006,150.77594106716896,-293.5479510744601,-291.5518821343379,1.9960689401221998,0.00393105987780018,1,0.9500068587436488,False,linear

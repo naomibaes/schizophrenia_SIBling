@@ -1,0 +1,3 @@
+The majority of analyses were run in TDM Studio (U.S. Newsstream ProQuest; export restrictions apply) on an 8-vCPU Intel Xeon Platinum 8259CL @ 2.50 GHz system (4 physical cores / 8 threads, ~30 GB RAM). Transformer-based models were executed on a GPU-backed Amazon SageMaker instance (NVIDIA Tesla T4, ~16 GB VRAM; ≈15 GiB usable) provisioned via TDM Studio, using a matched conda environment for reproducibility. 
+
+Janus inference was run on the University of Melbourne’s Spartan HPC (Research Computing Services; Lafayette et al., 2016) via the gpu-a100 partition; jobs were allocated 8 CPU threads and 48 GB RAM with an NVIDIA A100 (80 GB VRAM).

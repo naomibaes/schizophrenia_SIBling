@@ -1,0 +1,212 @@
+README_statistical_analysis_plan.txt
+SIBling schizophrenia case study — statistical analysis plan (R)
+
+LAST UPDATED: 2026-02-25
+LOCATION IN REPO: statistical_analyses/
+
+# how to run R scripts: source("statistical_analyses/00_build_panel.r")
+
+source("statistical_analyses/01_gls_trends.r")
+
+--------------------------------------------------------------------
+0) Overview (what we are testing)
+--------------------------------------------------------------------
+We address RQ1–RQ6 using a 3-stage time-series analysis pipeline, applied to BOTH lexical forms:
+  - schizophrenia (noun)
+  - schizophrenic (adjective)
+
+Core variables (annual series):
+  - Salience: relative frequency of the term (proportion of all tokens/articles; logged)
+  - Sentiment: Valence index (Warriner norms; higher = more positive after scoring choice)
+  - Intensity: Arousal index (Warriner norms; higher = more arousing after scoring choice)
+  - Breadth: cosine dissimilarity-based breadth index (higher = broader/more diverse contexts)
+
+Key design principles:
+  - Annual observations are temporally autocorrelated → use AR(1) error structures in GLS models.
+  - We evaluate whether observed semantic trends are robust to changes in salience (frequency confound).
+  - We test temporal precedence (salience leading semantic change) using ARDL-type dynamic regressions.
+  - Observational data: temporal precedence ≠ causation; interpret ARDL as directional association.
+
+All outputs are written to:
+  statistical_analyses/output/stats/   (tidy CSV tables)
+  statistical_analyses/output/logs/    (human-readable summaries)
+
+--------------------------------------------------------------------
+1) Scripts and how they map to Research Questions
+--------------------------------------------------------------------
+
+A) 00_build_panel.R
+PURPOSE:
+  Builds a single annual panel dataset for each form (noun/adjective), then stacks them.
+
+INPUTS:
+  From output/SIB_trends/ (or wherever the CSVs are):
+    - schizophrenia_annual_valence_indices.csv
+    - schizophrenia_annual_arousal_indices.csv
+    - breadth_scores_schizophrenia_yearly_nocap.csv
+    - rel_freq_text_counts_byyear_schizophrenia.csv
+    - schizophrenic_annual_valence_indices.csv
+    - schizophrenic_annual_arousal_indices.csv
+    - breadth_scores_schizophrenic_yearly_nocap.csv
+    - rel_freq_text_counts_byyear_schizophrenic.csv
+
+OUTPUT:
+  output/stats/yearly_panel_stacked.csv
+  (Contains year, year_dec, form, log_salience, valence/arousal/breadth + SEs)
+
+MAPS TO RQs:
+  This script is preprocessing only; it enables all downstream RQs.
+
+----------------------------------------
+
+B) 01_gls_trends.R
+PURPOSE:
+  Stage 1 and Stage 2 analyses using time-series GLS with AR(1) errors.
+
+STAGE 1: Temporal trends in each series
+  Model: metric_t ~ year (per decade scaling), AR(1) errors
+  Implemented as: gls(metric ~ year_dec, correlation = corAR1(~year))
+
+STAGE 2: Temporal trends controlling for salience
+  Model: metric_t ~ year + log_salience, AR(1) errors
+  Implemented as: gls(metric ~ year_dec + log_salience, corAR1(~year))
+
+WEIGHTING:
+  When SEs are available for annual indices, models use inverse-variance weighting (varFixed on SE^2).
+
+OUTPUTS:
+  RQ1 (salience trend):
+    - output/stats/rq1_salience_trend.csv
+
+  RQ2–RQ4 (trend-only):
+    - output/stats/rq2to4_dimensions_trend.csv
+
+  RQ2–RQ4 (trend + salience covariate):
+    - output/stats/rq2to4_dimensions_trend_plus_salience.csv
+
+  Human-readable:
+    - output/logs/gls_summaries.txt
+
+MAPS TO RQs:
+  RQ1: Has the cultural salience increased over time?
+    - Uses log_salience ~ year_dec AR(1)
+
+  RQ2: Do sentiment (valence) trends change over time?
+    - Uses valence ~ year_dec AR(1) (and + salience in Stage 2)
+
+  RQ3: Does breadth increase over time?
+    - Uses breadth ~ year_dec AR(1) (and + salience in Stage 2)
+
+  RQ4: Does arousal/intensity change over time?
+    - Uses arousal ~ year_dec AR(1) (and + salience in Stage 2)
+
+INTERPRETATION:
+  The year_dec coefficient is change PER DECADE.
+  Stage 2 checks whether year trends persist after controlling for log_salience.
+
+----------------------------------------
+
+C) 02_ardl.R
+PURPOSE:
+  Stage 3: Test whether increases in salience precede subsequent semantic change (RQ6).
+
+MODEL CLASS:
+  Autoregressive Distributed Lag / Dynamic Regression
+
+Baseline ARDL form:
+  metric_t = a + phi * metric_(t-1) + beta * log_salience_(t-1) + e_t
+  (Generalizes to small lag orders chosen by AIC.)
+
+PROCEDURE:
+  1) Stationarity checks: Augmented Dickey–Fuller tests
+     - If series appears non-stationary, difference that series (levels vs diff tracked in outputs).
+  2) Lag selection via AIC over a small grid (p,q in 1..2 by default).
+  3) Robust inference using HAC (Newey–West) standard errors.
+  4) Diagnostics:
+     - Breusch–Godfrey (serial correlation)
+     - Breusch–Pagan (heteroskedasticity)
+     - CUSUM stability test (parameter stability)
+
+OUTPUTS:
+  - output/stats/rq6_ardl_results.csv
+      Contains HAC coefficient tables, chosen lags, and stationarity decisions.
+  - output/stats/rq6_ardl_diagnostics.csv
+      Contains diagnostic p-values and model metadata.
+
+MAPS TO RQs:
+  RQ6: Do increases in cultural salience predict subsequent changes in sentiment, intensity, or breadth?
+    - Focus on coefficient(s) for lagged log_salience terms (e.g., L(log_salience,1))
+    - Interpret as directional association (temporal precedence), not causal effect.
+
+----------------------------------------
+
+D) 03_form_comparison.R
+PURPOSE:
+  Supplementary comparison of schizophrenia (noun) vs schizophrenic (adjective).
+
+MODEL:
+  metric_t ~ year_dec * form  with AR(1) errors within each form
+  Implemented as: gls(metric ~ year_dec * form, correlation = corAR1(~year | form))
+
+PRIMARY TEST:
+  The interaction term (year_dec:formschizophrenic) indicates whether slopes differ by lexical form.
+
+OUTPUT:
+  - output/stats/supp_form_comparison.csv
+
+MAPS TO RQs / Supplement:
+  “Comparison of schizophrenia and schizophrenic”
+    - Compare salience, valence, arousal (and optionally breadth)
+    - Determines whether connotational trends are consistent across forms and whether changes
+      in adjectival labeling reflect broader shifts in discourse.
+
+----------------------------------------
+
+E) 99_run_all.R
+PURPOSE:
+  Convenience runner that sources scripts in the correct order:
+    00_build_panel.R → 01_gls_trends.R → 02_ardl.R → 03_form_comparison.R
+
+HOW TO RUN:
+  From repo root (VS Code terminal):
+    Rscript statistical_analyses/99_run_all.R
+
+--------------------------------------------------------------------
+2) Where to find the answers quickly (which outputs to open)
+--------------------------------------------------------------------
+
+RQ1 (salience trend):
+  output/stats/rq1_salience_trend.csv
+  - Look at the year_dec coefficient by form.
+
+RQ2–RQ4 (primary trends):
+  output/stats/rq2to4_dimensions_trend.csv
+  - Filter metric == valence/arousal/breadth; inspect year_dec.
+
+RQ2–RQ4 (trend robustness controlling for salience):
+  output/stats/rq2to4_dimensions_trend_plus_salience.csv
+  - Inspect year_dec (does it remain?) and log_salience.
+
+RQ6 (ARDL salience → later semantic change):
+  output/stats/rq6_ardl_results.csv
+  - Inspect lagged log_salience coefficient(s) with HAC SE.
+  output/stats/rq6_ardl_diagnostics.csv
+  - Confirm diagnostics are acceptable.
+
+Noun vs adjective comparison:
+  output/stats/supp_form_comparison.csv
+  - Inspect year_dec:form interaction term.
+
+--------------------------------------------------------------------
+3) Notes / sanity checks (common failure points)
+--------------------------------------------------------------------
+- Ensure both forms have salience CSVs; otherwise Stage 2 and ARDL can’t run for both.
+- ARDL requires aligned year coverage after NA removal/differencing.
+- If term frequency is ever zero in a year, log(proportion) needs a small offset (already handled).
+- If early years have high SE, inverse-variance weighting stabilizes GLS estimates.
+- Keep “year_dec” scaling (per decade) consistent across models for interpretable reporting.
+- Themes (RQ5) are handled outside this statistical pipeline (topic modeling / qualitative analysis).
+
+--------------------------------------------------------------------
+END
+--------------------------------------------------------------------

@@ -1,0 +1,20 @@
+{
+  "data_dir": "output\\SIB_trends",
+  "output_dir": "output\\nrc_robustness",
+  "year_min": 1985,
+  "year_max": 2025,
+  "media_file": null,
+  "media_dir": "output\\indices_complementary",
+  "media_file_pattern": "rel_freq_text_counts_byyear_{target}.csv",
+  "media_value_col": "proportion",
+  "media_log_transformed": true,
+  "plot_requested": true,
+  "plot_created": true,
+  "plot_error": null,
+  "primary_specifications": {
+    "schizophrenia_valence": "quadratic",
+    "schizophrenic_valence": "linear",
+    "schizophrenia_arousal": "quadratic",
+    "schizophrenic_arousal": "quadratic"
+  }
+}

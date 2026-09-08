@@ -1,0 +1,2 @@
+reference_form,comparison_form,coefficient,estimate,standard_error,t_value,p_value,rho,log_likelihood,aic,n_observations,n_years_per_form,residual_df,converged
+schizophrenia,schizophrenic,year_c_x_form_schizophrenic,-1.6992140495932992e-05,0.00012579504453144483,-0.13507797989359976,0.8928981921081312,0.18159623559569354,302.44607867714967,-592.8921573542993,82,41,78,True
