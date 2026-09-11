@@ -8,16 +8,7 @@ at both the global level and within user-defined phases.
 Phases can be supplied at runtime by repeating:
     --phase DIMENSION:LABEL:START_YEAR:END_YEAR
 
-Lemmas can be excluded from the contributor analyses at runtime with:
-    --exclude-lemmas LEMMA [LEMMA ...]
-
-Excluded lemmas are retained when the annual Valence and Arousal indices are
-calculated, but they are removed before contributor relative frequencies,
-percentage shares, and rankings are calculated. This is useful for excluding
-the query terms themselves from analyses of their surrounding context.
-
 For example:
-    --exclude-lemmas narcissism narcissistic narcissist
     --phase valence:decreasing_valence:1996:2025
     --phase arousal:increasing_arousal:1981:1994
     --phase arousal:decreasing_arousal:2003:2025
@@ -314,7 +305,6 @@ def process_one_target(
     min_delta_rel_freq: float = 0.0,
     start_year: Optional[int] = None,
     end_year: Optional[int] = None,
-    excluded_lemmas: Optional[List[str]] = None,
     phases: Optional[
         Dict[str, List[Tuple[str, int, int]]]
     ] = None,
@@ -325,16 +315,8 @@ def process_one_target(
       - Compute collocate contributions to overall change (global)
       - Compute collocate contributions by user-defined phases
 
-    Thresholds are applied to contribution files only. Excluded lemmas are
-    also removed from contribution calculations only; they remain part of the
-    annual Valence and Arousal indices.
+    Thresholds are applied to contribution files only.
     """
-
-    excluded_lemma_set = {
-        str(lemma).strip().casefold()
-        for lemma in (excluded_lemmas or [])
-        if str(lemma).strip()
-    }
 
     all_csvs = [
         os.path.join(target_dir, f)
@@ -380,9 +362,7 @@ def process_one_target(
         try:
             df = pd.read_csv(fp, dtype={"cooccurrence": str})
             target, _ = extract_file_details(fp)
-            df["cooccurrence"] = (
-                df["cooccurrence"].astype(str).str.strip().str.casefold()
-            )
+            df["cooccurrence"] = df["cooccurrence"].astype(str).str.lower()
 
             v_mean, v_se, v_norm, v_norm_se = compute_weighted_index(
                 df, warriner_df, "V.Mean.Sum"
@@ -419,16 +399,6 @@ def process_one_target(
                 right_on="word",
                 how="inner",
             )
-
-            # The annual indices above intentionally use all Warriner-matched
-            # terms. For contributor analyses, remove query terms (or any
-            # other user-supplied lemmas) before computing relative
-            # frequencies, contribution scores, shares, and rankings.
-            if excluded_lemma_set:
-                merged = merged[
-                    ~merged["cooccurrence"].isin(excluded_lemma_set)
-                ].copy()
-
             if merged.empty:
                 continue
 
@@ -584,8 +554,18 @@ def process_one_target(
     global_merged.to_csv(global_path, index=False)
 
     # -----------------------------------------------------------------
-    # Phase contributions
+    # Phase contributions: quadratic-model-consistent decomposition
     # -----------------------------------------------------------------
+    # IMPORTANT:
+    # Phase boundaries are defined from the quadratic model of the annual
+    # Valence/Arousal index. To make the contributor analysis consistent with
+    # that model, each collocate's annual relative-frequency series is projected
+    # onto the SAME quadratic time basis over the SAME full study years.
+    # Contributions are then based on the fitted change between the phase
+    # endpoints, rather than the raw frequency difference between two single
+    # endpoint years. By linearity of OLS, the unfiltered word contributions
+    # sum to the fitted change in the corresponding annual index (up to
+    # floating-point tolerance).
     phase_rows = []
 
     target_phases = (
@@ -601,78 +581,188 @@ def process_one_target(
             f"phase-level contributions."
         )
 
-    for dimension in ["valence", "arousal"]:
-        dim_phases = target_phases.get(dimension, [])
-        if not dim_phases:
-            continue
+    model_years = sorted(yearly_word_stats.keys())
 
-        for phase_label, phase_start, phase_end in dim_phases:
-            phase_years = sorted(
-                y for y in yearly_word_stats.keys()
-                if phase_start <= y <= phase_end
+    if len(model_years) >= 3 and target_phases:
+        year_center = float(np.mean(model_years))
+        year_c = np.asarray(model_years, dtype=float) - year_center
+        X_all = np.column_stack([
+            np.ones(len(model_years), dtype=float),
+            year_c,
+            year_c ** 2,
+        ])
+
+        # All rated collocates observed anywhere in the study span. Missing
+        # word-years are genuine zero relative frequency and must remain zero
+        # so that the yearly frequency vectors sum to 1.
+        all_model_words = sorted({
+            word
+            for y in model_years
+            for word in yearly_word_stats[y].keys()
+        })
+
+        # Cache each word's quadratic coefficients once. The fitted frequency
+        # trajectory is shared by Valence and Arousal; only the rating deviation
+        # changes by dimension.
+        word_models = {}
+        for word in all_model_words:
+            p_series = np.asarray([
+                yearly_word_stats.get(y, {}).get(word, {}).get("rel_freq", 0.0)
+                for y in model_years
+            ], dtype=float)
+            beta, *_ = np.linalg.lstsq(X_all, p_series, rcond=None)
+
+            rating_source = next(
+                (yearly_word_stats[y][word] for y in model_years
+                 if word in yearly_word_stats[y]),
+                None,
             )
-
-            if len(phase_years) < 2:
-                print(
-                    f"⚠ Skipping {target_name} {dimension} phase '{phase_label}' "
-                    f"because fewer than 2 years were found in range {phase_start}-{phase_end}."
-                )
+            if rating_source is None:
                 continue
 
-            phase_earliest = min(phase_years)
-            phase_latest = max(phase_years)
+            word_models[word] = {
+                "beta": beta,
+                "valence": float(rating_source["valence"]),
+                "arousal": float(rating_source["arousal"]),
+            }
 
-            all_words = set()
-            for y in phase_years:
-                all_words.update(yearly_word_stats[y].keys())
+        index_by_dimension = {
+            "valence": (
+                val_df.set_index("year")["avg_valence_index"].to_dict(),
+                mean_val,
+            ),
+            "arousal": (
+                aro_df.set_index("year")["avg_arousal_index"].to_dict(),
+                mean_aro,
+            ),
+        }
 
-            for word in all_words:
-                early_stats = yearly_word_stats.get(phase_earliest, {}).get(word, {})
-                late_stats = yearly_word_stats.get(phase_latest, {}).get(word, {})
+        for dimension in ["valence", "arousal"]:
+            dim_phases = target_phases.get(dimension, [])
+            if not dim_phases:
+                continue
 
-                p_early = float(early_stats.get("rel_freq", 0.0))
-                p_late = float(late_stats.get("rel_freq", 0.0))
-                delta_p = p_late - p_early
+            index_map, rating_baseline = index_by_dimension[dimension]
+            index_series = np.asarray(
+                [index_map[y] for y in model_years],
+                dtype=float,
+            )
+            index_beta, *_ = np.linalg.lstsq(X_all, index_series, rcond=None)
 
-                total_count = 0.0
-                rating_val = None
+            for phase_label, phase_start, phase_end in dim_phases:
+                phase_years = [
+                    y for y in model_years
+                    if phase_start <= y <= phase_end
+                ]
 
-                for y in phase_years:
-                    ystats = yearly_word_stats.get(y, {}).get(word)
-                    if ystats is not None:
-                        total_count += float(ystats.get("count", 0.0))
-                        if rating_val is None:
-                            rating_val = float(ystats[dimension])
-
-                if rating_val is None:
+                if len(phase_years) < 2:
+                    print(
+                        f"⚠ Skipping {target_name} {dimension} phase "
+                        f"'{phase_label}' because fewer than 2 years were "
+                        f"found in range {phase_start}-{phase_end}."
+                    )
                     continue
 
-                if dimension == "valence":
-                    dev = rating_val - mean_val
-                    contrib = dev * delta_p
-                else:
-                    dev = rating_val - mean_aro
-                    contrib = dev * delta_p
+                phase_earliest = min(phase_years)
+                phase_latest = max(phase_years)
 
-                phase_rows.append(
-                    {
-                        "target": target_name,
-                        "dimension": dimension,
-                        "phase": phase_label,
-                        "phase_start": phase_start,
-                        "phase_end": phase_end,
-                        "observed_start_year": phase_earliest,
-                        "observed_end_year": phase_latest,
-                        "word": word,
-                        "rating": rating_val,
-                        "deviation": dev,
-                        "rel_freq_early": p_early,
-                        "rel_freq_late": p_late,
-                        "delta_rel_freq": delta_p,
-                        "total_count": total_count,
-                        "contribution": contrib,
-                    }
+                x_early = np.asarray([
+                    1.0,
+                    phase_earliest - year_center,
+                    (phase_earliest - year_center) ** 2,
+                ])
+                x_late = np.asarray([
+                    1.0,
+                    phase_latest - year_center,
+                    (phase_latest - year_center) ** 2,
+                ])
+
+                fitted_index_early = float(x_early @ index_beta)
+                fitted_index_late = float(x_late @ index_beta)
+                model_fitted_change = fitted_index_late - fitted_index_early
+
+                phase_buffer = []
+
+                for word, model_info in word_models.items():
+                    beta = model_info["beta"]
+                    p_early_fit = float(x_early @ beta)
+                    p_late_fit = float(x_late @ beta)
+                    delta_p_fit = p_late_fit - p_early_fit
+
+                    rating_val = float(model_info[dimension])
+                    dev = rating_val - rating_baseline
+                    contrib = dev * delta_p_fit
+
+                    total_count = sum(
+                        float(
+                            yearly_word_stats.get(y, {})
+                            .get(word, {})
+                            .get("count", 0.0)
+                        )
+                        for y in phase_years
+                    )
+
+                    phase_buffer.append(
+                        {
+                            "target": target_name,
+                            "dimension": dimension,
+                            "phase": phase_label,
+                            "phase_start": phase_start,
+                            "phase_end": phase_end,
+                            "observed_start_year": phase_earliest,
+                            "observed_end_year": phase_latest,
+                            "word": word,
+                            "rating": rating_val,
+                            "deviation": dev,
+                            # Retain the old names for downstream compatibility,
+                            # but these are now MODEL-FITTED frequencies.
+                            "rel_freq_early": p_early_fit,
+                            "rel_freq_late": p_late_fit,
+                            "delta_rel_freq": delta_p_fit,
+                            "total_count": total_count,
+                            "contribution": contrib,
+                            "model_fitted_index_early": fitted_index_early,
+                            "model_fitted_index_late": fitted_index_late,
+                            "model_fitted_change": model_fitted_change,
+                            "frequency_change_basis": "quadratic_fitted",
+                        }
+                    )
+
+                phase_net = sum(row["contribution"] for row in phase_buffer)
+                tolerance = max(1e-10, abs(model_fitted_change) * 1e-8)
+
+                if not np.isclose(
+                    phase_net,
+                    model_fitted_change,
+                    rtol=1e-8,
+                    atol=tolerance,
+                ):
+                    raise RuntimeError(
+                        f"Quadratic decomposition check failed for "
+                        f"{target_name} {dimension} {phase_label}: "
+                        f"word contributions sum to {phase_net:.12g}, but "
+                        f"the fitted index changes by {model_fitted_change:.12g}."
+                    )
+
+                direction = (
+                    "increase" if model_fitted_change > 0
+                    else "decrease" if model_fitted_change < 0
+                    else "no change"
                 )
+                print(
+                    f"✓ {target_name} {dimension} {phase_label} "
+                    f"({phase_earliest}–{phase_latest}): fitted index "
+                    f"change = {model_fitted_change:.6g} ({direction}); "
+                    f"summed contributions = {phase_net:.6g}"
+                )
+
+                phase_rows.extend(phase_buffer)
+
+    elif target_phases:
+        print(
+            f"⚠ Fewer than 3 observed years are available for {target_name}; "
+            f"quadratic phase decomposition cannot be computed."
+        )
 
     phase_columns = [
         "target",
@@ -690,9 +780,12 @@ def process_one_target(
         "delta_rel_freq",
         "total_count",
         "contribution",
+        "model_fitted_index_early",
+        "model_fitted_index_late",
+        "model_fitted_change",
+        "frequency_change_basis",
     ]
 
-    # Supplying columns prevents a zero-byte CSV when no phases are defined.
     phase_df = pd.DataFrame(phase_rows, columns=phase_columns)
 
     if not phase_df.empty:
@@ -703,24 +796,37 @@ def process_one_target(
             if sub.empty:
                 continue
 
-            min_dev = min_valence_dev if dimension == "valence" else min_arousal_dev
-            sub = apply_thresholds(
-                sub,
-                dev_col="deviation",
-                contrib_col="contribution",
-                min_dev=min_dev,
-                min_total_count=min_total_count,
-                min_delta_rel_freq=min_delta_rel_freq,
+            min_dev = (
+                min_valence_dev if dimension == "valence"
+                else min_arousal_dev
             )
+
+            # Keep ALL rows so their sum remains the exact quadratic
+            # decomposition. Thresholds are recorded as a presentation flag
+            # instead of deleting rows and changing the net contribution.
+            passes = np.ones(len(sub), dtype=bool)
+            if min_dev > 0.0:
+                passes &= sub["deviation"].abs() >= min_dev
+            if min_total_count > 0.0:
+                passes &= sub["total_count"] >= min_total_count
+            if min_delta_rel_freq > 0.0:
+                passes &= sub["delta_rel_freq"].abs() >= min_delta_rel_freq
+            sub["passes_thresholds"] = passes
+
             sub = compute_share_columns(sub, "contribution", dimension)
+            sub["abs_contribution"] = sub["contribution"].abs()
             out_phase_chunks.append(sub)
 
-        phase_df = pd.concat(out_phase_chunks, ignore_index=True) if out_phase_chunks else pd.DataFrame()
+        phase_df = (
+            pd.concat(out_phase_chunks, ignore_index=True)
+            if out_phase_chunks
+            else pd.DataFrame()
+        )
 
         if not phase_df.empty:
             phase_df = phase_df.sort_values(
                 ["dimension", "phase_start", "phase", "abs_contribution"],
-                ascending=[True, True, True, False]
+                ascending=[True, True, True, False],
             )
 
     phase_path = os.path.join(
@@ -820,18 +926,6 @@ def main():
         ),
     )
 
-    ap.add_argument(
-        "--exclude-lemmas",
-        nargs="+",
-        default=[],
-        metavar="LEMMA",
-        help=(
-            "One or more lemmas to exclude from global and phase contributor "
-            "calculations. Annual Valence and Arousal indices are unchanged. "
-            "Example: --exclude-lemmas narcissism narcissistic narcissist"
-        ),
-    )
-
     args = ap.parse_args()
 
     if args.phase and not args.target:
@@ -850,21 +944,6 @@ def main():
                     f"  {dimension}: {label} "
                     f"({phase_start}–{phase_end})"
                 )
-        print()
-
-    excluded_lemmas = sorted(
-        {
-            str(lemma).strip().casefold()
-            for lemma in args.exclude_lemmas
-            if str(lemma).strip()
-        }
-    )
-
-    if excluded_lemmas:
-        print(
-            "Excluding from contributor analyses: "
-            + ", ".join(excluded_lemmas)
-        )
         print()
 
     output_root = args.output_root or args.input_root
@@ -886,7 +965,6 @@ def main():
             min_delta_rel_freq=args.min_delta_rel_freq,
             start_year=args.start_year,
             end_year=args.end_year,
-            excluded_lemmas=excluded_lemmas,
             phases=(
                 command_line_phases
                 if args.phase

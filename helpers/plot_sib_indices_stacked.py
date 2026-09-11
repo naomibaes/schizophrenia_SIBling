@@ -280,11 +280,11 @@ def plot_valence_arousal_breadth_stacked(
     plot_index_time_series_on_ax(
         axes[2],
         csv_path=[
-            "output/SIB_trends/breadth_scores_schizophrenia_yearly_all_boot200_1985_2025.csv",
-            "output/SIB_trends/breadth_scores_schizophrenic_yearly_all_boot200_1985_2025.csv",
+            "output/SIB_trends/breadth_scores_schizophrenia_yearly_n50_rep10_1985_2025.csv",
+            "output/SIB_trends/breadth_scores_schizophrenic_yearly_n50_rep10_1985_2025.csv",
         ],
         year_col="year",
-        mean_col="cosine_dissim_mean",
+        mean_col="breadth_score",
         ci_lo_col="breadth_ci_lo",
         ci_hi_col="breadth_ci_hi",
         term_col="term",
@@ -298,7 +298,7 @@ def plot_valence_arousal_breadth_stacked(
         tick_alignment="left",
         tick_rotation=45,
         xlim=xlim,
-        ylim=(0.18, 0.23),
+        ylim=(0.17, 0.24),
         legend_loc="upper right",
         label_fs=12, tick_fs=10, legend_fs=11
     )

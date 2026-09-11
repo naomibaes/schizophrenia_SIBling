@@ -23,7 +23,7 @@ if (!file.exists(panel_path)) {
 df <- read_csv(panel_path, show_col_types = FALSE)
 
 # Safety: required columns
-need_cols <- c("form", "year", "log_salience", "valence", "valence_se", "arousal", "arousal_se")
+need_cols <- c("form", "year", "log_salience", "valence", "valence_se", "arousal", "arousal_se", "breadth", "breadth_se")
 missing_cols <- setdiff(need_cols, names(df))
 if (length(missing_cols) > 0) {
   stop("Panel is missing required columns: ", paste(missing_cols, collapse = ", "))
