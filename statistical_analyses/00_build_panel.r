@@ -3,29 +3,24 @@ suppressPackageStartupMessages({
 })
 
 # ------------------------------------------------------------
-# Output dirs
+# Output dirs (analysis products live under statistical_analyses/)
 # ------------------------------------------------------------
 dir.create("statistical_analyses/output/stats", recursive = TRUE, showWarnings = FALSE)
 dir.create("statistical_analyses/output/logs",  recursive = TRUE, showWarnings = FALSE)
 
 # ------------------------------------------------------------
-# CONFIG
-#
-# PRIMARY Breadth estimator:
-# - 50 sentences per draw
-# - 10 draws per form/year
-# - without replacement within each draw
-# - complete annual pool restored before next draw
-# - annual Breadth = mean of the 10 draw-level scores
-# - annual SE = SD across the 10 scores / sqrt(10)
-# - 95% t interval with df = 9
+# CONFIG: edit filenames/paths here ONCE
+# (Inputs live under output/...; results under statistical_analyses/output/...)
 # ------------------------------------------------------------
 cfg <- tribble(
-  ~form,            ~salience_file,                                                               ~breadth_file,                                                                  ~valence_file,                                               ~arousal_file,
-  "schizophrenia",  "output/indices_complementary/rel_freq_text_counts_byyear_schizophrenia.csv", "output/SIB_trends/breadth_scores_schizophrenia_yearly_n50_rep10_1985_2025.csv", "output/SIB_trends/schizophrenia_annual_valence_indices.csv", "output/SIB_trends/schizophrenia_annual_arousal_indices.csv",
-  "schizophrenic",  "output/indices_complementary/rel_freq_text_counts_byyear_schizophrenic.csv", "output/SIB_trends/breadth_scores_schizophrenic_yearly_n50_rep10_1985_2025.csv", "output/SIB_trends/schizophrenic_annual_valence_indices.csv", "output/SIB_trends/schizophrenic_annual_arousal_indices.csv"
+  ~form,            ~salience_file,                                                              ~breadth_file,                                                           ~valence_file,                                                 ~arousal_file,
+  "schizophrenia",  "output/indices_complementary/rel_freq_text_counts_byyear_schizophrenia.csv","output/SIB_trends/breadth_scores_schizophrenia_yearly_all_boot200_1985_2025.csv","output/SIB_trends/schizophrenia_annual_valence_indices.csv",   "output/SIB_trends/schizophrenia_annual_arousal_indices.csv",
+  "schizophrenic",  "output/indices_complementary/rel_freq_text_counts_byyear_schizophrenic.csv","output/SIB_trends/breadth_scores_schizophrenic_yearly_all_boot200_1985_2025.csv","output/SIB_trends/schizophrenic_annual_valence_indices.csv",   "output/SIB_trends/schizophrenic_annual_arousal_indices.csv"
 )
 
+# ------------------------------------------------------------
+# Analysis window
+# ------------------------------------------------------------
 YEAR_MIN <- 1985
 YEAR_MAX <- 2025
 
@@ -44,67 +39,6 @@ if (nrow(missing) > 0) {
 }
 
 # ------------------------------------------------------------
-# Read + validate primary Breadth file
-# ------------------------------------------------------------
-read_primary_breadth <- function(path) {
-  b <- read_csv(path, show_col_types = FALSE)
-
-  required <- c(
-    "year",
-    "n_total",
-    "n_used_per_draw",
-    "n_reps",
-    "breadth_score",
-    "breadth_rep_sd",
-    "breadth_rep_se",
-    "ci_level",
-    "degrees_freedom",
-    "t_critical",
-    "breadth_ci_lo",
-    "breadth_ci_hi"
-  )
-
-  missing_cols <- setdiff(required, names(b))
-  if (length(missing_cols) > 0) {
-    stop(
-      "Primary Breadth file ", path,
-      " is missing required columns: ",
-      paste(missing_cols, collapse = ", "),
-      call. = FALSE
-    )
-  }
-
-  bad <- b %>%
-    filter(
-      n_used_per_draw != 50 |
-      n_reps != 10 |
-      degrees_freedom != 9
-    )
-
-  if (nrow(bad) > 0) {
-    cat("\nUnexpected Breadth sampling metadata in:\n", path, "\n")
-    print(bad %>% select(year, n_used_per_draw, n_reps, degrees_freedom))
-    stop("Primary Breadth file does not match the intended 50 x 10 estimator.")
-  }
-
-  b %>%
-    transmute(
-      year,
-      breadth = breadth_score,
-      breadth_se = breadth_rep_se,
-      breadth_rep_sd,
-      breadth_ci_lo,
-      breadth_ci_hi,
-      breadth_ci_level = ci_level,
-      breadth_df = degrees_freedom,
-      breadth_t_critical = t_critical,
-      breadth_n_total = n_total,
-      breadth_n_used_per_draw = n_used_per_draw,
-      breadth_n_reps = n_reps
-    )
-}
-
-# ------------------------------------------------------------
 # Read + build yearly panel per form
 # ------------------------------------------------------------
 read_panel <- function(form, salience_file, breadth_file, valence_file, arousal_file) {
@@ -116,7 +50,12 @@ read_panel <- function(form, salience_file, breadth_file, valence_file, arousal_
       log_salience = log(proportion + 1e-12)
     )
 
-  breadth <- read_primary_breadth(breadth_file)
+  breadth <- read_csv(breadth_file, show_col_types = FALSE) %>%
+    transmute(
+      year,
+      breadth = cosine_dissim_mean,
+      breadth_se = breadth_boot_se
+    )
 
   val <- read_csv(valence_file, show_col_types = FALSE) %>%
     transmute(
@@ -145,30 +84,12 @@ df <- pmap_dfr(cfg, read_panel) %>%
   group_by(form) %>%
   mutate(
     year0 = min(year, na.rm = TRUE),
-    year_c = year - year0
+    year_dec = (year - year0) / 10
   ) %>%
   ungroup()
 
 if (nrow(df) == 0) {
-  stop("After filtering to ", YEAR_MIN, "–", YEAR_MAX,
-       ", panel has 0 rows. Check input year columns.")
-}
-
-# ------------------------------------------------------------
-# Primary Breadth sanity checks
-# ------------------------------------------------------------
-bad_breadth <- df %>%
-  filter(
-    is.na(breadth) |
-    is.na(breadth_se) |
-    !is.finite(breadth_se) |
-    breadth_se <= 0
-  )
-
-if (nrow(bad_breadth) > 0) {
-  cat("\nInvalid primary Breadth values:\n")
-  print(bad_breadth %>% select(form, year, breadth, breadth_se))
-  stop("Primary Breadth panel failed sanity checks.")
+  stop("After filtering to ", YEAR_MIN, "–", YEAR_MAX, ", panel has 0 rows. Check input year columns.")
 }
 
 # ------------------------------------------------------------
@@ -254,7 +175,7 @@ write_csv(descriptives, desc_csv)
 cat("Wrote ", desc_csv, "\n", sep = "")
 
 # ------------------------------------------------------------
-# Write primary panel + sanity log
+# Write panel + sanity log
 # ------------------------------------------------------------
 out_csv <- "statistical_analyses/output/stats/yearly_panel_stacked.csv"
 write_csv(df, out_csv)
@@ -262,15 +183,14 @@ cat("Wrote ", out_csv, "\n", sep = "")
 
 sink("statistical_analyses/output/logs/00_build_panel_sanity.txt")
 cat("=== 00_build_panel sanity ===\n\n")
-cat("Window:", YEAR_MIN, "to", YEAR_MAX, "\n")
-cat("PRIMARY Breadth: 50 sentences x 10 draws per form/year\n")
-cat("Breadth point estimate: mean of 10 draw-level scores\n")
-cat("Breadth SE: SD across 10 scores / sqrt(10)\n")
-cat("Breadth interval: 95% t interval, df = 9\n\n")
+cat("Window:", YEAR_MIN, "to", YEAR_MAX, "\n\n")
 
 cat("Rows total:", nrow(df), "\n")
 cat("\nRows per form:\n")
 print(table(df$form))
+
+cat("\nYear range overall:\n")
+print(range(df$year, na.rm = TRUE))
 
 cat("\nYear range by form:\n")
 print(
@@ -287,20 +207,11 @@ print(
 cat("\nNA counts by column:\n")
 print(colSums(is.na(df)))
 
-cat("\nBreadth estimator metadata:\n")
-print(
-  df %>%
-    group_by(form) %>%
-    summarise(
-      n_used_per_draw = unique(breadth_n_used_per_draw),
-      n_reps = unique(breadth_n_reps),
-      df = unique(breadth_df),
-      ci_level = unique(breadth_ci_level),
-      min_annual_pool = min(breadth_n_total),
-      max_annual_pool = max(breadth_n_total),
-      .groups = "drop"
-    )
-)
+cat("\nHead (first 3 rows):\n")
+print(head(df, 3))
+
+cat("\nTail (last 3 rows):\n")
+print(tail(df, 3))
 
 cat("\nYearly series descriptives:\n")
 print(descriptives)

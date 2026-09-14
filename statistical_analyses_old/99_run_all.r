@@ -1,5 +1,0 @@
-source("statistical_analyses/00_build_panel.r")
-source("statistical_analyses/01_gls_trends.r")
-source("statistical_analyses/02_ardl.r")
-source("statistical_analyses/03_form_comparison.r")
-cat("\nALL DONE. See statistical_analyses/output/stats/ and statistical_analyses/output/logs/\n")

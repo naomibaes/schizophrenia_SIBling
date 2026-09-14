@@ -1,44 +1,37 @@
 section,form,metric,model,term,estimate,std.error,p.value,note,estimate_fmt,se_fmt,p_fmt
-RQ1 salience trend,schizophrenia,log_salience,AR1 GLS,year_c,0.02396216334222058,0.00492858634766301,1.9347654913068597e-5,year_c slope (per year),0.023962,0.004929,<.001
-RQ1 salience trend,schizophrenic,log_salience,AR1 GLS,year_c,-0.03803795404934354,0.00418462857247476,3.5514284819481196e-11,year_c slope (per year),-0.038038,0.004185,<.001
-RQ2–RQ4 dimension trends,schizophrenia,valence,AR1 GLS,year_c,-4.7196073865937336e-4,0.00197882892895065,0.8127381779761501,year_c slope (per year),-0.000472,0.001979,0.813
-RQ2–RQ4 dimension trends,schizophrenia,arousal,AR1 GLS,year_c,-2.327088658495476e-5,8.219681969323469e-4,0.9775583470285264,year_c slope (per year),-0.000023,0.000822,0.978
-RQ2–RQ4 dimension trends,schizophrenia,breadth,AR1 GLS,year_c,3.9495238735297447e-4,1.17202790357113e-4,0.00170551328910036,year_c slope (per year),0.000395,0.000117,0.002
-RQ2–RQ4 dimension trends,schizophrenic,valence,AR1 GLS,year_c,-0.00287356763013996,0.00153810237532543,0.06925249171193645,year_c slope (per year),-0.002874,0.001538,0.069
-RQ2–RQ4 dimension trends,schizophrenic,arousal,AR1 GLS,year_c,0.00170701707638036,0.00106568383826591,0.11726885243872082,year_c slope (per year),0.001707,0.001066,0.117
-RQ2–RQ4 dimension trends,schizophrenic,breadth,AR1 GLS,year_c,3.58706486963426e-4,8.011326828692705e-5,6.408859896617303e-5,year_c slope (per year),0.000359,0.000080,<.001
-Stage 2 trends + salience covariate,schizophrenia,valence,AR1 GLS + log_salience,year_c,-0.00165596162799216,0.0021875374052124,0.453719370684965,"year_c slope (per year), controlling for salience",-0.001656,0.002188,0.454
-Stage 2 trends + salience covariate,schizophrenia,valence,AR1 GLS + log_salience,log_salience,0.05350049246471197,0.05976008889790165,0.37628706533623335,log_salience covariate,0.053500,0.059760,0.376
-Stage 2 trends + salience covariate,schizophrenia,arousal,AR1 GLS + log_salience,year_c,-9.512598239509528e-4,0.00106958719887747,0.379399575157232,"year_c slope (per year), controlling for salience",-0.000951,0.001070,0.379
-Stage 2 trends + salience covariate,schizophrenia,arousal,AR1 GLS + log_salience,log_salience,0.04193437900660937,0.02460847034276421,0.0965347908545146,log_salience covariate,0.041934,0.024608,0.097
-Stage 2 trends + salience covariate,schizophrenia,breadth,AR1 GLS + log_salience,year_c,3.1071301975615543e-4,2.239178334527449e-4,0.173336528840697,"year_c slope (per year), controlling for salience",0.000311,0.000224,0.173
-Stage 2 trends + salience covariate,schizophrenia,breadth,AR1 GLS + log_salience,log_salience,0.00326964243907879,0.00739002275092241,0.660678949822785,log_salience covariate,0.003270,0.007390,0.661
-Stage 2 trends + salience covariate,schizophrenic,valence,AR1 GLS + log_salience,year_c,8.272934010681802e-4,0.00282297694063741,0.7710729641960425,"year_c slope (per year), controlling for salience",0.000827,0.002823,0.771
-Stage 2 trends + salience covariate,schizophrenic,valence,AR1 GLS + log_salience,log_salience,0.10376383245158782,0.06820100623301201,0.13642770448744165,log_salience covariate,0.103764,0.068201,0.136
-Stage 2 trends + salience covariate,schizophrenic,arousal,AR1 GLS + log_salience,year_c,0.0055323586739533,0.00141751417294929,3.7630415649450566e-4,"year_c slope (per year), controlling for salience",0.005532,0.001418,<.001
-Stage 2 trends + salience covariate,schizophrenic,arousal,AR1 GLS + log_salience,log_salience,0.10635507451441456,0.03147953861219493,0.00169511925629206,log_salience covariate,0.106355,0.031480,0.002
-Stage 2 trends + salience covariate,schizophrenic,breadth,AR1 GLS + log_salience,year_c,1.9391071684635728e-4,2.661243300020501e-4,0.4706845321326122,"year_c slope (per year), controlling for salience",0.000194,0.000266,0.471
-Stage 2 trends + salience covariate,schizophrenic,breadth,AR1 GLS + log_salience,log_salience,-0.00444892492976126,0.00676551992306399,0.514766718676519,log_salience covariate,-0.004449,0.006766,0.515
-RQ6 ARDL (salience precedes change),schizophrenia,valence,"ARDL(p=1, q=1), HAC","L(log_salience, 1:1)",0.03210903170411482,0.05080393073154395,0.5313682144084859,"y=diff, x=diff, AIC=-124.1",0.032109,0.050804,0.531
-RQ6 ARDL (salience precedes change),schizophrenia,arousal,"ARDL(p=2, q=1), HAC","L(log_salience, 1:1)",0.00355541464538355,0.02592646919498353,0.891733312781101,"y=diff, x=diff, AIC=-184.1",0.003555,0.025926,0.892
-RQ6 ARDL (salience precedes change),schizophrenia,breadth,"ARDL(p=1, q=1), HAC","L(log_salience, 1:1)",-0.00268838297926216,0.00974970710033153,0.784324547636087,"y=diff, x=diff, AIC=-274.7",-0.002688,0.009750,0.784
-RQ6 ARDL (salience precedes change),schizophrenic,valence,"ARDL(p=1, q=1), HAC","L(log_salience, 1:1)",-0.07088754274582669,0.07447135365407243,0.3475071056049521,"y=diff, x=diff, AIC=-95.5",-0.070888,0.074471,0.348
-RQ6 ARDL (salience precedes change),schizophrenic,arousal,"ARDL(p=1, q=1), HAC","L(log_salience, 1:1)",-0.03797178328002096,0.03291148155606602,0.256203131585034,"y=diff, x=diff, AIC=-158.5",-0.037972,0.032911,0.256
-RQ6 ARDL (salience precedes change),schizophrenic,breadth,"ARDL(p=1, q=1), HAC","L(log_salience, 1:1)",-0.00490345585308197,0.00743942402763412,0.5140144697863791,"y=diff, x=diff, AIC=-264.7",-0.004903,0.007439,0.514
-RQ6 diagnostics,schizophrenia,valence,"ARDL(p=1, q=1)",diagnostics,NA,NA,NA,BG p=0.354; BP p=0.358; CUSUM p=NA,NA,NA,NA
-RQ6 diagnostics,schizophrenia,arousal,"ARDL(p=2, q=1)",diagnostics,NA,NA,NA,BG p=0.569; BP p=0.126; CUSUM p=NA,NA,NA,NA
-RQ6 diagnostics,schizophrenia,breadth,"ARDL(p=1, q=1)",diagnostics,NA,NA,NA,BG p=0.139; BP p=0.776; CUSUM p=NA,NA,NA,NA
-RQ6 diagnostics,schizophrenic,valence,"ARDL(p=1, q=1)",diagnostics,NA,NA,NA,BG p=0.331; BP p=0.750; CUSUM p=NA,NA,NA,NA
-RQ6 diagnostics,schizophrenic,arousal,"ARDL(p=1, q=1)",diagnostics,NA,NA,NA,BG p=0.158; BP p=0.289; CUSUM p=NA,NA,NA,NA
-RQ6 diagnostics,schizophrenic,breadth,"ARDL(p=1, q=1)",diagnostics,NA,NA,NA,BG p=<.001; BP p=0.304; CUSUM p=NA,NA,NA,NA
-Supplement: lexical-form Year × Form,stacked,log_salience,AR1 GLS (within-form AR1),year_c:formschizophrenic,-0.0616502384802545,0.00629747673451812,3.203062682765391e-15,interaction: difference in slopes (per year),-0.061650,0.006297,<.001
-Supplement: lexical-form Year × Form,stacked,valence,AR1 GLS (within-form AR1),year_c:formschizophrenic,-0.00241172157710657,0.00281791409396163,0.39470035208507226,interaction: difference in slopes (per year),-0.002412,0.002818,0.395
-Supplement: lexical-form Year × Form,stacked,arousal,AR1 GLS (within-form AR1),year_c:formschizophrenic,0.00173006529342618,0.00148976232143785,0.2490603225950553,interaction: difference in slopes (per year),0.001730,0.001490,0.249
-Supplement: lexical-form Year × Form,stacked,breadth,AR1 GLS (within-form AR1),year_c:formschizophrenic,-1.5366361569102154e-5,1.3716934845739394e-4,0.9110915756284932,interaction: difference in slopes (per year),-0.000015,0.000137,0.911
-Appendix: full-pool Breadth robustness,schizophrenia,breadth,full-pool AR1 GLS,year_c,3.180176690119261e-4,8.707810099191608e-5,7.628064448407352e-4,all annual contexts; year_c slope (per year),0.000318,0.000087,<.001
-Appendix: full-pool Breadth robustness,schizophrenic,breadth,full-pool AR1 GLS,year_c,2.0597260029435585e-4,5.745036265476168e-5,9.251364926675076e-4,all annual contexts; year_c slope (per year),0.000206,0.000057,<.001
-Appendix: full-pool Breadth + salience,schizophrenia,breadth,full-pool AR1 GLS + log_salience,year_c,3.6402587280215295e-4,1.4300869180700212e-4,0.01509267296589542,all annual contexts; year slope controlling for salience,0.000364,0.000143,0.015
-Appendix: full-pool Breadth + salience,schizophrenia,breadth,full-pool AR1 GLS + log_salience,log_salience,-0.0021213616577496,0.00487850927152644,0.6661395409298516,all annual contexts; log_salience covariate,-0.002121,0.004879,0.666
-Appendix: full-pool Breadth + salience,schizophrenic,breadth,full-pool AR1 GLS + log_salience,year_c,4.684578950302045e-4,1.3768105202377782e-4,0.00158546862795721,all annual contexts; year slope controlling for salience,0.000468,0.000138,0.002
-Appendix: full-pool Breadth + salience,schizophrenic,breadth,full-pool AR1 GLS + log_salience,log_salience,0.00727158279435282,0.00352607431305456,0.04607118750615827,all annual contexts; log_salience covariate,0.007272,0.003526,0.046
-Appendix: full-pool Breadth Year × Form,stacked,breadth,full-pool AR1 GLS (within-form AR1),year_c:formschizophrenic,-1.2734123604062807e-4,1.1974677860484188e-4,0.29087228877500526,all annual contexts; difference in slopes (per year),-0.000127,0.000120,0.291
+RQ1 salience trend,schizophrenia,log_salience,AR1 GLS,year_dec,0.10321482566408952,0.25512067603431154,0.6877517956743966,year_dec slope (per decade),0.103,0.255,0.688
+RQ1 salience trend,schizophrenic,log_salience,AR1 GLS,year_dec,-0.4310959210894229,0.04200781163164219,2.988222772478534e-13,year_dec slope (per decade),-0.431,0.042,<.001
+RQ2–RQ4 dimension trends,schizophrenia,valence,AR1 GLS,year_dec,-0.00589684535306635,0.02020207995911127,0.7717403061592933,year_dec slope (per decade),-0.006,0.020,0.772
+RQ2–RQ4 dimension trends,schizophrenia,arousal,AR1 GLS,year_dec,0.00116436574459138,0.00927805091626513,0.9007019215438397,year_dec slope (per decade),0.001,0.009,0.901
+RQ2–RQ4 dimension trends,schizophrenia,breadth,AR1 GLS,year_dec,0.00205972600300187,5.745036263745506e-4,9.251364895249884e-4,year_dec slope (per decade),0.002,0.001,<.001
+RQ2–RQ4 dimension trends,schizophrenic,valence,AR1 GLS,year_dec,-0.03094426018375611,0.01412133196520289,0.03376792950764362,year_dec slope (per decade),-0.031,0.014,0.034
+RQ2–RQ4 dimension trends,schizophrenic,arousal,AR1 GLS,year_dec,0.01768950178444564,0.01008176197937707,0.08628909170266764,year_dec slope (per decade),0.018,0.010,0.086
+RQ2–RQ4 dimension trends,schizophrenic,breadth,AR1 GLS,year_dec,0.00205972600300187,5.745036263745506e-4,9.251364895249884e-4,year_dec slope (per decade),0.002,0.001,<.001
+Stage 2 trends + salience covariate,schizophrenia,valence,AR1 GLS + log_salience,year_dec,-0.01592229085041894,0.02043782655922663,0.44021103790877314,"year_dec slope (per decade), controlling for salience",-0.016,0.020,0.440
+Stage 2 trends + salience covariate,schizophrenia,valence,AR1 GLS + log_salience,log_salience,0.046776941950835343,0.05334732150814902,0.38544738053360195,log_salience covariate,0.047,0.053,0.385
+Stage 2 trends + salience covariate,schizophrenia,arousal,AR1 GLS + log_salience,year_dec,-0.00544598681307507,0.01194933212626441,0.6508583621015751,"year_dec slope (per decade), controlling for salience",-0.005,0.012,0.651
+Stage 2 trends + salience covariate,schizophrenia,arousal,AR1 GLS + log_salience,log_salience,0.0348890022416926,0.02245151068161011,0.12752134416782912,log_salience covariate,0.035,0.022,0.128
+Stage 2 trends + salience covariate,schizophrenia,breadth,AR1 GLS + log_salience,year_dec,7.553705378052821e-4,9.808395043500917e-4,0.4459863711999914,"year_dec slope (per decade), controlling for salience",0.001,0.001,0.446
+Stage 2 trends + salience covariate,schizophrenia,breadth,AR1 GLS + log_salience,log_salience,0.00588457637535121,0.00364626561666075,0.11483165035881436,log_salience covariate,0.006,0.004,0.115
+Stage 2 trends + salience covariate,schizophrenic,valence,AR1 GLS + log_salience,year_dec,0.00704692993588578,0.02656709179433493,0.7920841317652683,"year_dec slope (per decade), controlling for salience",0.007,0.027,0.792
+Stage 2 trends + salience covariate,schizophrenic,valence,AR1 GLS + log_salience,log_salience,0.1024425939203873,0.0624046982300845,0.10797111333294997,log_salience covariate,0.102,0.062,0.108
+Stage 2 trends + salience covariate,schizophrenic,arousal,AR1 GLS + log_salience,year_dec,0.05526671095308857,0.0145304800768198,4.458476526761726e-4,"year_dec slope (per decade), controlling for salience",0.055,0.015,<.001
+Stage 2 trends + salience covariate,schizophrenic,arousal,AR1 GLS + log_salience,log_salience,0.10083475204526068,0.02970761022909002,0.0014892772432606,log_salience covariate,0.101,0.030,0.001
+Stage 2 trends + salience covariate,schizophrenic,breadth,AR1 GLS + log_salience,year_dec,0.00468457895029404,0.00137681052008275,0.00158546862628384,"year_dec slope (per decade), controlling for salience",0.005,0.001,0.002
+Stage 2 trends + salience covariate,schizophrenic,breadth,AR1 GLS + log_salience,log_salience,0.00727158279425728,0.00352607431267756,0.04607118748678883,log_salience covariate,0.007,0.004,0.046
+RQ6 ARDL (salience precedes change),schizophrenia,valence,"ARDL(p=2, q=2), HAC","L(log_salience, 1:2)1",0.070285747736712,0.02911633559412039,0.02070559062979143,"y=diff, x=diff, AIC=-139.0",0.070,0.029,0.021
+RQ6 ARDL (salience precedes change),schizophrenia,valence,"ARDL(p=2, q=2), HAC","L(log_salience, 1:2)2",0.11385451676338595,0.03398423359176836,0.00183425015393269,"y=diff, x=diff, AIC=-139.0",0.114,0.034,0.002
+RQ6 ARDL (salience precedes change),schizophrenia,arousal,"ARDL(p=1, q=1), HAC","L(log_salience, 1:1)",-0.03497314868284462,0.02043640782815558,0.0945793831601695,"y=diff, x=diff, AIC=-205.8",-0.035,0.020,0.095
+RQ6 ARDL (salience precedes change),schizophrenia,breadth,"ARDL(p=1, q=1), HAC","L(log_salience, 1:1)",0.00226449863541174,0.00555340804706047,0.6858594098765318,"y=diff, x=diff, AIC=-290.7",0.002,0.006,0.686
+RQ6 ARDL (salience precedes change),schizophrenic,valence,"ARDL(p=1, q=1), HAC","L(log_salience, 1:1)",-0.04413836827832338,0.07203053490214624,0.5434106134575227,"y=diff, x=diff, AIC=-106.4",-0.044,0.072,0.543
+RQ6 ARDL (salience precedes change),schizophrenic,arousal,"ARDL(p=2, q=1), HAC","L(log_salience, 1:1)",-0.0354062852390154,0.02631403734134508,0.18622579761152028,"y=diff, x=diff, AIC=-173.7",-0.035,0.026,0.186
+RQ6 ARDL (salience precedes change),schizophrenic,breadth,"ARDL(p=1, q=1), HAC","L(log_salience, 1:1)",-0.00634889361392778,0.00725166411851481,0.38710156464666434,"y=diff, x=diff, AIC=-291.6",-0.006,0.007,0.387
+RQ6 diagnostics,schizophrenia,valence,"ARDL(p=2, q=2)",diagnostics,NA,NA,NA,BG p=0.194; BP p=0.700; CUSUM p=NA,NA,NA,NA
+RQ6 diagnostics,schizophrenia,arousal,"ARDL(p=1, q=1)",diagnostics,NA,NA,NA,BG p=0.020; BP p=0.091; CUSUM p=NA,NA,NA,NA
+RQ6 diagnostics,schizophrenia,breadth,"ARDL(p=1, q=1)",diagnostics,NA,NA,NA,BG p=0.033; BP p=0.801; CUSUM p=NA,NA,NA,NA
+RQ6 diagnostics,schizophrenic,valence,"ARDL(p=1, q=1)",diagnostics,NA,NA,NA,BG p=0.021; BP p=0.294; CUSUM p=NA,NA,NA,NA
+RQ6 diagnostics,schizophrenic,arousal,"ARDL(p=2, q=1)",diagnostics,NA,NA,NA,BG p=0.351; BP p=0.213; CUSUM p=NA,NA,NA,NA
+RQ6 diagnostics,schizophrenic,breadth,"ARDL(p=1, q=1)",diagnostics,NA,NA,NA,BG p=0.037; BP p=0.118; CUSUM p=NA,NA,NA,NA
+Supplement: noun vs adjective (Year × Form),stacked,log_salience,AR1 GLS (within-form AR1),year_dec:formschizophrenic,-0.5556747312623171,0.11964639195075788,1.186830622488624e-5,interaction: difference in slopes (per decade),-0.556,0.120,<.001
+Supplement: noun vs adjective (Year × Form),stacked,valence,AR1 GLS (within-form AR1),year_dec:formschizophrenic,-0.02320669028403864,0.02780220840033062,0.4061431817663146,interaction: difference in slopes (per decade),-0.023,0.028,0.406
+Supplement: noun vs adjective (Year × Form),stacked,arousal,AR1 GLS (within-form AR1),year_dec:formschizophrenic,0.01559891790736437,0.01577598141429715,0.3254835152192189,interaction: difference in slopes (per decade),0.016,0.016,0.325

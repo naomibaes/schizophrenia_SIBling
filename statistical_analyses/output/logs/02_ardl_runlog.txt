@@ -4,12 +4,12 @@ Panel: statistical_analyses/output/stats/yearly_panel_stacked.csv
 
 Diagnostics preview:
 # A tibble: 6 × 13
-  form         metric p_lag q_lag    AIC y_transform x_transform y_adf_p x_adf_p
-  <chr>        <chr>  <int> <int>  <dbl> <chr>       <chr>         <dbl>   <dbl>
-1 schizophren… valen…     1     1 -124.  diff        diff          0.917   0.199
-2 schizophren… arous…     2     1 -184.  diff        diff          0.904   0.199
-3 schizophren… bread…     1     1 -275.  diff        diff          0.262   0.199
-4 schizophren… valen…     1     1  -95.5 diff        diff          0.128   0.349
-5 schizophren… arous…     1     1 -159.  diff        diff          0.785   0.349
-6 schizophren… bread…     1     1 -265.  diff        diff          0.536   0.349
-# ℹ 4 more variables: bg_p <dbl>, bp_p <dbl>, cusum_p <dbl>, note <chr>
+  form  metric p_lag q_lag    AIC y_transform x_transform y_adf_p x_adf_p   bg_p
+  <chr> <chr>  <int> <int>  <dbl> <chr>       <chr>         <dbl>   <dbl>  <dbl>
+1 schi… valen…     1     1 -124.  diff        diff          0.917   0.199 0.354 
+2 schi… arous…     2     1 -184.  diff        diff          0.904   0.199 0.569 
+3 schi… bread…     1     1 -311.  diff        diff          0.459   0.199 0.0503
+4 schi… valen…     1     1  -95.5 diff        diff          0.128   0.349 0.331 
+5 schi… arous…     1     1 -159.  diff        diff          0.785   0.349 0.158 
+6 schi… bread…     1     1 -292.  diff        diff          0.279   0.349 0.0119
+# ℹ 3 more variables: bp_p <dbl>, cusum_p <dbl>, note <chr>

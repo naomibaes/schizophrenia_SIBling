@@ -43,3 +43,6 @@ secrets.json
 .cache/
 model_cache/
 models/
+
+__pycache__/
+*.pyc

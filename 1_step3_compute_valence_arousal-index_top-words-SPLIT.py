@@ -305,6 +305,7 @@ def process_one_target(
     min_delta_rel_freq: float = 0.0,
     start_year: Optional[int] = None,
     end_year: Optional[int] = None,
+    exclude_lemmas: Optional[List[str]] = None,
     phases: Optional[
         Dict[str, List[Tuple[str, int, int]]]
     ] = None,
@@ -316,7 +317,18 @@ def process_one_target(
       - Compute collocate contributions by user-defined phases
 
     Thresholds are applied to contribution files only.
+
+    Lemmas supplied via --exclude-lemmas are excluded only from the reported
+    contributor tables/rankings. They remain in the annual Valence/Arousal
+    index calculations and in the relative-frequency denominator, and they are
+    retained internally for the exact quadratic decomposition check.
     """
+
+    excluded_lemma_set = {
+        str(lemma).strip().casefold()
+        for lemma in (exclude_lemmas or [])
+        if str(lemma).strip()
+    }
 
     all_csvs = [
         os.path.join(target_dir, f)
@@ -402,6 +414,37 @@ def process_one_target(
             if merged.empty:
                 continue
 
+            # IMPORTANT FOR THE QUADRATIC DECOMPOSITION:
+            # yearly_word_stats is a dictionary keyed by lemma, so repeated
+            # rows for the same lower-cased lemma must be combined before the
+            # dictionary is populated. Otherwise later rows overwrite earlier
+            # ones and the per-year relative frequencies no longer sum to 1,
+            # which breaks the exact OLS decomposition.
+            #
+            # We collapse duplicate merged rows while preserving EXACTLY the
+            # weighted Valence/Arousal numerator and denominator used by the
+            # annual index calculation above. This also handles duplicate
+            # lexicon rows safely.
+            merged["count"] = pd.to_numeric(merged["count"], errors="coerce").fillna(0.0)
+            merged["_valence_weighted"] = merged["count"] * merged["V.Mean.Sum"]
+            merged["_arousal_weighted"] = merged["count"] * merged["A.Mean.Sum"]
+
+            merged = (
+                merged.groupby("cooccurrence", as_index=False, sort=False)
+                .agg(
+                    count=("count", "sum"),
+                    _valence_weighted=("_valence_weighted", "sum"),
+                    _arousal_weighted=("_arousal_weighted", "sum"),
+                )
+            )
+
+            merged = merged[merged["count"] > 0].copy()
+            if merged.empty:
+                continue
+
+            merged["V.Mean.Sum"] = merged["_valence_weighted"] / merged["count"]
+            merged["A.Mean.Sum"] = merged["_arousal_weighted"] / merged["count"]
+
             total_count_year = merged["count"].sum()
             if total_count_year == 0:
                 continue
@@ -440,6 +483,19 @@ def process_one_target(
                     gstats["p_early"] = p
                 if year == latest_year:
                     gstats["p_late"] = p
+
+            # Defensive check: after duplicate lower-cased lemmas have been
+            # collapsed, the rated-collocate relative-frequency vector must
+            # sum to 1. This is the identity required by the exact quadratic
+            # contributor decomposition below.
+            rel_freq_mass = sum(
+                stats["rel_freq"] for stats in yearly_word_stats[year].values()
+            )
+            if not np.isclose(rel_freq_mass, 1.0, rtol=1e-10, atol=1e-12):
+                raise RuntimeError(
+                    f"Relative-frequency mass for {target_name} {year} is "
+                    f"{rel_freq_mass:.12g}, expected 1.0."
+                )
 
         except Exception as e:
             print(f"Error processing {fp}: {e}")
@@ -499,6 +555,14 @@ def process_one_target(
         )
 
     global_df = pd.DataFrame(global_rows)
+
+    # Exclusions are presentation/output exclusions only. The annual indices,
+    # yearly relative-frequency denominators, and all internal statistics above
+    # were computed with these lemmas still present.
+    if not global_df.empty and excluded_lemma_set:
+        global_df = global_df[
+            ~global_df["word"].astype(str).str.casefold().isin(excluded_lemma_set)
+        ].copy()
 
     if not global_df.empty:
         global_val_df = global_df[
@@ -788,6 +852,16 @@ def process_one_target(
 
     phase_df = pd.DataFrame(phase_rows, columns=phase_columns)
 
+    # IMPORTANT: the quadratic decomposition check above uses ALL rated
+    # collocates, including excluded lemmas. Only now do we remove requested
+    # lemmas from the reported contributor tables. Therefore the displayed
+    # contributor rows need not sum to model_fitted_change when exclusions are
+    # active; the internal all-word decomposition still does.
+    if not phase_df.empty and excluded_lemma_set:
+        phase_df = phase_df[
+            ~phase_df["word"].astype(str).str.casefold().isin(excluded_lemma_set)
+        ].copy()
+
     if not phase_df.empty:
         out_phase_chunks = []
 
@@ -801,9 +875,11 @@ def process_one_target(
                 else min_arousal_dev
             )
 
-            # Keep ALL rows so their sum remains the exact quadratic
-            # decomposition. Thresholds are recorded as a presentation flag
-            # instead of deleting rows and changing the net contribution.
+            # Keep all non-excluded rows regardless of thresholds.
+            # Thresholds are recorded as a presentation flag rather than
+            # deleting additional rows. The exact all-word quadratic
+            # decomposition was checked before requested exclusions were
+            # applied.
             passes = np.ones(len(sub), dtype=bool)
             if min_dev > 0.0:
                 passes &= sub["deviation"].abs() >= min_dev
@@ -813,7 +889,22 @@ def process_one_target(
                 passes &= sub["delta_rel_freq"].abs() >= min_delta_rel_freq
             sub["passes_thresholds"] = passes
 
-            sub = compute_share_columns(sub, "contribution", dimension)
+            # Percentage shares must be normalized WITHIN each phase,
+            # not across all phases belonging to the same dimension.
+            # Otherwise, e.g. increasing- and decreasing-arousal phases would
+            # jointly sum to 100% instead of each phase independently summing
+            # to 100%.
+            phase_share_chunks = []
+            phase_group_cols = ["phase", "phase_start", "phase_end"]
+            for _, phase_sub in sub.groupby(
+                phase_group_cols, sort=False, dropna=False
+            ):
+                phase_sub = compute_share_columns(
+                    phase_sub, "contribution", dimension
+                )
+                phase_share_chunks.append(phase_sub)
+
+            sub = pd.concat(phase_share_chunks, ignore_index=True)
             sub["abs_contribution"] = sub["contribution"].abs()
             out_phase_chunks.append(sub)
 
@@ -914,6 +1005,18 @@ def main():
     )
 
     ap.add_argument(
+        "--exclude-lemmas",
+        nargs="+",
+        default=[],
+        metavar="LEMMA",
+        help=(
+            "One or more exact lemmas to omit from contributor outputs and "
+            "rankings only. They remain included in annual Valence/Arousal "
+            "indices and in the relative-frequency denominator."
+        ),
+    )
+
+    ap.add_argument(
         "--phase",
         action="append",
         default=[],
@@ -965,6 +1068,7 @@ def main():
             min_delta_rel_freq=args.min_delta_rel_freq,
             start_year=args.start_year,
             end_year=args.end_year,
+            exclude_lemmas=args.exclude_lemmas,
             phases=(
                 command_line_phases
                 if args.phase
