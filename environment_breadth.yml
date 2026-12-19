@@ -1,9 +1,8 @@
 name: pytorch_p310
 channels:
   - conda-forge
-  - https://tdm-notebook-prod:tdmstudio4nexus@nexus.prod.int.tdmstudio.proquest.com/repository/conda-forge-prod
-  - https://tdm-notebook-prod:tdmstudio4nexus@nexus.prod.int.tdmstudio.proquest.com/repository/pytorch-proxy-prod
-  - https://tdm-notebook-prod:tdmstudio4nexus@nexus.prod.int.tdmstudio.proquest.com/repository/nvidia-proxy-prod
+  - pytorch
+  - nvidia
 dependencies:
   - _libgcc_mutex=0.1=conda_forge
   - _openmp_mutex=4.5=2_gnu
